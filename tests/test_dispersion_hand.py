@@ -252,3 +252,14 @@ def test_hourly_field_accumulates():
     low_lid = D.point_concentration(1.0, np.array([800.0]), np.array([0.0]), 0.0, 4, 1.0, 60, 1, 2, 303, 303,
                                     urban=True, zi=128.0)
     assert float(low_lid["chi"][0]) != pytest.approx(float(unit["max"][0]), rel=1e-3)
+
+
+def test_well_mixed_formula_applies_from_sigma_z_over_zi_of_1_6():
+    # added in review 2026-11-19: ISC3 switches to uniform mixing at sigma_z / z_i >= 1.6 whatever the number of
+    # image terms; with one image term the reflection sum is far from the well-mixed value, so the switch shows
+    zi, he = 100.0, 50.0
+    for ratio in (1.6, 1.7, 1.9):
+        v = D.vertical_term(0.0, he, ratio * zi, zi, True, n_images=1)
+        assert float(v) == pytest.approx(np.sqrt(2 * np.pi) * ratio, rel=1e-12)
+    below = D.vertical_term(0.0, he, 1.5 * zi, zi, True, n_images=1)
+    assert float(below) != pytest.approx(np.sqrt(2 * np.pi) * 1.5, rel=1e-3)

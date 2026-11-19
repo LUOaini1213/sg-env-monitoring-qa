@@ -87,3 +87,12 @@ def test_air_features_copy_and_flat_lengths():
     # a equals b at hours 0-2 (run 1, 2, 3) and at hour 5; c equals a and b only at hour 5
     assert f["copy_rl"]["a"].tolist() == [1, 2, 3, 0, 0, 1]
     assert f["lx"]["a"].iloc[0] == pytest.approx(np.log(2))
+
+
+def test_robust_flag_needs_a_score_strictly_above_k():
+    # added in review 2026-11-19: |z| equal to k is not flagged, just above is
+    idx = pd.date_range("2026-01-01", periods=4, freq="h")
+    zs = pd.DataFrame({"west": [3.0, -3.0, 3.01, np.nan], "east": [0.0, 2.99, -3.01, 1.0]}, index=idx)
+    m = Dt.robust_air_flags({"zs": zs}, k=3.0)
+    assert m["west"].tolist() == [False, False, True, False]
+    assert m["east"].tolist() == [False, False, True, False]

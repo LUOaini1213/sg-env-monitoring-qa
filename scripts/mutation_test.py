@@ -141,6 +141,14 @@ MUTANTS = [
      "frac[i, j] = geom.intersection(shape).area", "land fraction not normalised"),
     ("M60", "src/envqa/airqa.py", "gap = np.maximum(0.0, np.maximum(lo - (c_pub + step / 2), (c_pub - step / 2) - hi))",
      "gap = np.maximum(0.0, np.maximum(lo - c_pub, c_pub - hi))", "concentration rounding ignored in the PSI check"),
+    # added in review 2026-11-19: independent mutants the suite first missed, each now caught by a new test
+    ("M61", "src/envqa/dispersion.py", "v = np.where(sz / zi >= 1.6, np.sqrt(2 * np.pi) * sz / zi, v)",
+     "v = np.where(sz / zi >= 2.0, np.sqrt(2 * np.pi) * sz / zi, v)", "well-mixed switch at the wrong ratio"),
+    ("M62", "src/envqa/psi.py", "out = np.where((x < 0) | (x > xb[-1]) | np.isnan(x), np.nan, out)",
+     "out = np.where((x <= 0) | (x > xb[-1]) | np.isnan(x), np.nan, out)", "zero concentration treated as invalid"),
+    ("M63", "src/envqa/evaluate.py", "hits = on[(on.index >= w0) & (on.index <= w1)]",
+     "hits = on[(on.index > w0) & (on.index <= w1)]", "event window open at its start"),
+    ("M64", "src/envqa/detectors.py", "m = zs.abs() > k", "m = zs.abs() >= k", "robust flag at exactly k"),
 ]
 
 # mutants that cannot change any result, with the reason (filled in after analysis)

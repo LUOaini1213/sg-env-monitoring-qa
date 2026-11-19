@@ -66,3 +66,13 @@ def test_delays_to_flags_and_label_runs():
     d = E.delays_to_flags(flags, runs)
     assert d["detected"].tolist() == [True, False]
     assert d["delay"].iloc[0] == 2.0 and np.isnan(d["delay"].iloc[1])
+
+
+def test_alarm_exactly_at_the_event_start_counts_with_zero_delay():
+    # added in review 2026-11-19: the event window is inclusive at its start
+    idx = pd.date_range("2026-01-01 00:00", periods=6, freq="h")
+    alarm = pd.Series([False, False, True, False, False, False], index=idx)
+    events = pd.DataFrame({"event_id": ["e1"], "start": [idx[2]], "end": [idx[4]]})
+    per, summary, _ = E.match_events(alarm, events)
+    assert bool(per.loc[0, "detected"]) and per.loc[0, "delay"] == 0.0
+    assert per.loc[0, "alarm_hours_in_window"] == 1 and summary["recall"] == 1.0

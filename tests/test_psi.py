@@ -81,3 +81,10 @@ def test_precision_change_detector():
     ch = airqa.precision_changes(long, ["co_eight_hour_max"])
     assert len(ch) == 1 and ch[0]["month"] == "2023-11"
     assert ch[0]["whole_number_share"] == 1.0 and ch[0]["whole_number_share_before"] == 0.0
+
+
+def test_zero_concentration_is_a_valid_reading_with_sub_index_zero():
+    # added in review 2026-11-19: 0 is the first breakpoint of every table, so it maps to sub-index 0, not NaN
+    for metric in psi.CONC_BREAKS:
+        assert psi.sub_index(0.0, metric) == 0.0
+    assert np.isnan(psi.sub_index(-0.1, "pm25_twenty_four_hourly"))

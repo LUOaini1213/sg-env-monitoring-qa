@@ -304,7 +304,7 @@ python scripts/mutation_test.py           # plants bugs one at a time and re-run
 
 ## Tests and mutation testing
 
-124 tests run offline on small committed fixtures; expected values in the core tests were worked out by hand or taken from the published examples, not copied from this code's output. The suite was mutation-tested: 60 bugs were planted one at a time in the core logic and the suite (without the README and snapshot tests) was re-run for each; 60 were caught and 0 are equivalent mutants that cannot change any result (score 100%, [`results/mutation_report.json`](results/mutation_report.json)).
+128 tests run offline on small committed fixtures; expected values in the core tests were worked out by hand or taken from the published examples, not copied from this code's output. The suite was mutation-tested: 64 bugs were planted one at a time in the core logic and the suite (without the README and snapshot tests) was re-run for each; 64 were caught and 0 are equivalent mutants that cannot change any result (score 100%, [`results/mutation_report.json`](results/mutation_report.json)).
 
 ## Repository layout
 
