@@ -1,0 +1,100 @@
+{
+ "checks": [
+  {
+   "check": "pm25_sub_index vs published pm25_twenty_four_hourly",
+   "period": "all",
+   "n": 449285,
+   "consistent_within_rounding": 411947,
+   "consistent_share": 0.9168946214540882,
+   "gap_over_1_step": 0,
+   "max_gap": 0.6500000000000004
+  },
+  {
+   "check": "pm10_sub_index vs published pm10_twenty_four_hourly",
+   "period": "all",
+   "n": 449285,
+   "consistent_within_rounding": 447868,
+   "consistent_share": 0.9968460999143083,
+   "gap_over_1_step": 0,
+   "max_gap": 0.5
+  },
+  {
+   "check": "so2_sub_index vs published so2_twenty_four_hourly",
+   "period": "all",
+   "n": 449285,
+   "consistent_within_rounding": 449002,
+   "consistent_share": 0.9993701102863438,
+   "gap_over_1_step": 194,
+   "max_gap": 4.150000000000006
+  },
+  {
+   "check": "co_sub_index vs published co_eight_hour_max",
+   "period": "before 2023-11",
+   "n": 322745,
+   "consistent_within_rounding": 322745,
+   "consistent_share": 1.0,
+   "gap_over_1_step": 0,
+   "max_gap": 0.0
+  },
+  {
+   "check": "co_sub_index vs published co_eight_hour_max",
+   "period": "from 2023-11",
+   "n": 126450,
+   "consistent_within_rounding": 833,
+   "consistent_share": 0.006587584025306445,
+   "gap_over_1_step": 125617,
+   "max_gap": 0.4450000000000003
+  },
+  {
+   "check": "o3_sub_index vs published o3_eight_hour_max",
+   "period": "all",
+   "n": 449195,
+   "consistent_within_rounding": 449194,
+   "consistent_share": 0.999997773795345,
+   "gap_over_1_step": 0,
+   "max_gap": 0.10999999999999943
+  },
+  {
+   "check": "PSI vs max sub-index",
+   "period": "regions",
+   "n": 449285,
+   "inconsistent": 0,
+   "consistent_share": 1.0,
+   "first": null,
+   "last": null,
+   "median_psi_minus_max_sub": null
+  },
+  {
+   "check": "PSI vs max sub-index",
+   "period": "national",
+   "n": 64549,
+   "inconsistent": 8658,
+   "consistent_share": 0.8658693395714883,
+   "first": "2020-03-17T19:00:00",
+   "last": "2021-03-30T15:00:00",
+   "median_psi_minus_max_sub": -13.0
+  },
+  {
+   "check": "24-h PM2.5 vs mean of last 24 hourly values (|diff| > 5)",
+   "period": "all",
+   "n": 405579,
+   "inconsistent": 162,
+   "consistent_share": 0.9996005710354826,
+   "median_abs_diff": 0.25
+  }
+ ],
+ "precision_changes": [
+  {
+   "metric": "co_eight_hour_max",
+   "month": "2023-11",
+   "whole_number_share_before": 0.00033467202141900936,
+   "whole_number_share": 0.9699570815450643
+  },
+  {
+   "metric": "co_eight_hour_max",
+   "month": "2023-12",
+   "whole_number_share_before": 0.3236536992031071,
+   "whole_number_share": 1.0
+  }
+ ]
+}

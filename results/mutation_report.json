@@ -1,0 +1,551 @@
+{
+ "total": 60,
+ "killed": 60,
+ "equivalent": 0,
+ "survived": 0,
+ "score": 1.0,
+ "excluded_tests": "golden (README and committed-results checks)",
+ "restored_clean": true,
+ "mutants": [
+  {
+   "id": "M01",
+   "file": "src/envqa/dispersion.py",
+   "bug": "buoyancy flux off by a factor of two",
+   "status": "killed",
+   "seconds": 7.6,
+   "caught_by": "tests\\test_dispersion_hand.py:69: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M02",
+   "file": "src/envqa/dispersion.py",
+   "bug": "momentum flux with the temperatures swapped",
+   "status": "killed",
+   "seconds": 9.0,
+   "caught_by": "tests\\test_dispersion_hand.py:71: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M03",
+   "file": "src/envqa/dispersion.py",
+   "bug": "stack-tip downwash constant",
+   "status": "killed",
+   "seconds": 9.6,
+   "caught_by": "tests\\test_dispersion_hand.py:132: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M04",
+   "file": "src/envqa/dispersion.py",
+   "bug": "neutral buoyant rise exponent",
+   "status": "killed",
+   "seconds": 10.6,
+   "caught_by": "tests\\test_dispersion_hand.py:82: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M05",
+   "file": "src/envqa/dispersion.py",
+   "bug": "large-flux rise coefficient",
+   "status": "killed",
+   "seconds": 8.1,
+   "caught_by": "tests\\test_dispersion_hand.py:93: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M06",
+   "file": "src/envqa/dispersion.py",
+   "bug": "stable rise exponent",
+   "status": "killed",
+   "seconds": 8.4,
+   "caught_by": "tests\\test_dispersion_hand.py:103: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M07",
+   "file": "src/envqa/dispersion.py",
+   "bug": "potential temperature gradients of E and F swapped",
+   "status": "killed",
+   "seconds": 10.3,
+   "caught_by": "tests\\test_dispersion_hand.py:102: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M08",
+   "file": "src/envqa/dispersion.py",
+   "bug": "sigma-y constant mistyped",
+   "status": "killed",
+   "seconds": 8.0,
+   "caught_by": "tests\\test_dispersion_hand.py:152: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M09",
+   "file": "src/envqa/dispersion.py",
+   "bug": "sigma-z distance ranges closed on the wrong side",
+   "status": "killed",
+   "seconds": 9.3,
+   "caught_by": "tests\\test_dispersion_hand.py:174: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M10",
+   "file": "src/envqa/dispersion.py",
+   "bug": "sigma-z not capped at 5000 m",
+   "status": "killed",
+   "seconds": 9.6,
+   "caught_by": "tests\\test_dispersion_hand.py:166: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M11",
+   "file": "src/envqa/dispersion.py",
+   "bug": "urban sigma-y coefficient",
+   "status": "killed",
+   "seconds": 8.0,
+   "caught_by": "tests\\test_dispersion_hand.py:184: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M12",
+   "file": "src/envqa/dispersion.py",
+   "bug": "buoyancy-induced dispersion divisor",
+   "status": "killed",
+   "seconds": 8.1,
+   "caught_by": "tests\\test_dispersion_hand.py:198: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M13",
+   "file": "src/envqa/dispersion.py",
+   "bug": "well-mixed switch too early",
+   "status": "killed",
+   "seconds": 10.4,
+   "caught_by": "tests\\test_dispersion_hand.py:55: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M14",
+   "file": "src/envqa/dispersion.py",
+   "bug": "plume above the lid still reaches the ground",
+   "status": "killed",
+   "seconds": 9.9,
+   "caught_by": "tests\\test_dispersion_hand.py:45: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M15",
+   "file": "src/envqa/dispersion.py",
+   "bug": "missing factor 2 in the plume equation",
+   "status": "killed",
+   "seconds": 10.8,
+   "caught_by": "tests\\test_dispersion_hand.py:23: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M16",
+   "file": "src/envqa/dispersion.py",
+   "bug": "rural wind-profile exponent for D",
+   "status": "killed",
+   "seconds": 12.1,
+   "caught_by": "tests\\test_dispersion_hand.py:139: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M17",
+   "file": "src/envqa/dispersion.py",
+   "bug": "stack-height wind floor",
+   "status": "killed",
+   "seconds": 10.1,
+   "caught_by": "tests\\test_dispersion_hand.py:145: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M18",
+   "file": "src/envqa/dispersion.py",
+   "bug": "mechanical mixing height coefficient",
+   "status": "killed",
+   "seconds": 8.9,
+   "caught_by": "tests\\test_dispersion_hand.py:219: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M19",
+   "file": "src/envqa/dispersion.py",
+   "bug": "plume blown towards the wind",
+   "status": "killed",
+   "seconds": 9.7,
+   "caught_by": "tests\\test_dispersion_hand.py:206: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M20",
+   "file": "src/envqa/dispersion.py",
+   "bug": "urban option no longer merges F into E",
+   "status": "killed",
+   "seconds": 8.8,
+   "caught_by": "tests\\test_dispersion_hand.py:231: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M21",
+   "file": "src/envqa/dispersion.py",
+   "bug": "light winds not raised to 1 m/s",
+   "status": "killed",
+   "seconds": 10.4,
+   "caught_by": "tests\\test_dispersion_hand.py:251: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M22",
+   "file": "src/envqa/stability.py",
+   "bug": "knots truncated instead of rounded",
+   "status": "killed",
+   "seconds": 9.0,
+   "caught_by": "tests\\test_stability_solar.py:11: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M23",
+   "file": "src/envqa/stability.py",
+   "bug": "strong insolation limit",
+   "status": "killed",
+   "seconds": 11.0,
+   "caught_by": "tests\\test_stability_solar.py:19: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M24",
+   "file": "src/envqa/stability.py",
+   "bug": "night-time cloud threshold",
+   "status": "killed",
+   "seconds": 9.2,
+   "caught_by": "tests\\test_stability_solar.py:28: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M25",
+   "file": "src/envqa/stability.py",
+   "bug": "ceiling band limit",
+   "status": "killed",
+   "seconds": 12.0,
+   "caught_by": "tests\\test_stability_solar.py:33: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M26",
+   "file": "src/envqa/stability.py",
+   "bug": "class G not merged into F",
+   "status": "killed",
+   "seconds": 11.1,
+   "caught_by": "tests\\test_stability_solar.py:54: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M27",
+   "file": "src/envqa/stability.py",
+   "bug": "one cell of Turner's table",
+   "status": "killed",
+   "seconds": 8.9,
+   "caught_by": "tests\\test_stability_solar.py:48: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M28",
+   "file": "src/envqa/solar.py",
+   "bug": "declination with the wrong sign",
+   "status": "killed",
+   "seconds": 8.1,
+   "caught_by": "tests\\test_stability_solar.py:77: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M29",
+   "file": "src/envqa/solar.py",
+   "bug": "longitude correction with the wrong sign",
+   "status": "killed",
+   "seconds": 10.9,
+   "caught_by": "tests\\test_stability_solar.py:77: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M30",
+   "file": "src/envqa/psi.py",
+   "bug": "PM2.5 breakpoint mistyped",
+   "status": "killed",
+   "seconds": 10.5,
+   "caught_by": "tests\\test_psi.py:11: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M31",
+   "file": "src/envqa/psi.py",
+   "bug": "banker's rounding instead of half-up",
+   "status": "killed",
+   "seconds": 10.6,
+   "caught_by": "tests\\test_psi.py:38: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M32",
+   "file": "src/envqa/qaflags.py",
+   "bug": "rate limit inclusive",
+   "status": "killed",
+   "seconds": 10.3,
+   "caught_by": "E       AssertionError: assert False",
+   "reason": ""
+  },
+  {
+   "id": "M33",
+   "file": "src/envqa/qaflags.py",
+   "bug": "flat line needs one more repeat",
+   "status": "killed",
+   "seconds": 9.0,
+   "caught_by": "E       AssertionError: assert [Timestamp('2...01 04:00:00')] == [Timestamp('2...01 04:00:00')]",
+   "reason": ""
+  },
+  {
+   "id": "M34",
+   "file": "src/envqa/qaflags.py",
+   "bug": "inter-region limit uses the smaller bound",
+   "status": "killed",
+   "seconds": 10.7,
+   "caught_by": "tests\\test_qaflags.py:78: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M35",
+   "file": "src/envqa/qaflags.py",
+   "bug": "inter-region check with too few regions",
+   "status": "killed",
+   "seconds": 7.8,
+   "caught_by": "E       AssertionError: assert False",
+   "reason": ""
+  },
+  {
+   "id": "M36",
+   "file": "src/envqa/qaflags.py",
+   "bug": "timestamp repaired when the slot is ambiguous",
+   "status": "killed",
+   "seconds": 9.0,
+   "caught_by": "E       AssertionError: assert False",
+   "reason": ""
+  },
+  {
+   "id": "M37",
+   "file": "src/envqa/qaflags.py",
+   "bug": "the wrong copy of a duplicate is repaired",
+   "status": "killed",
+   "seconds": 8.9,
+   "caught_by": "tests\\test_qaflags.py:24: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M38",
+   "file": "src/envqa/qaflags.py",
+   "bug": "missing values counted in runs",
+   "status": "killed",
+   "seconds": 11.4,
+   "caught_by": "tests\\test_qaflags.py:64: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M39",
+   "file": "src/envqa/evaluate.py",
+   "bug": "F1 without the factor 2",
+   "status": "killed",
+   "seconds": 8.1,
+   "caught_by": "tests\\test_detectors.py:78: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M40",
+   "file": "src/envqa/evaluate.py",
+   "bug": "early alarms ignored",
+   "status": "killed",
+   "seconds": 9.0,
+   "caught_by": "tests\\test_airqa.py:139: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M41",
+   "file": "src/envqa/evaluate.py",
+   "bug": "delay with the wrong sign",
+   "status": "killed",
+   "seconds": 9.2,
+   "caught_by": "tests\\test_airqa.py:139: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M42",
+   "file": "src/envqa/evaluate.py",
+   "bug": "runs end one step late",
+   "status": "killed",
+   "seconds": 8.4,
+   "caught_by": "E       IndexError: index 5 is out of bounds for axis 0 with size 5",
+   "reason": ""
+  },
+  {
+   "id": "M43",
+   "file": "src/envqa/detectors.py",
+   "bug": "MAD not scaled to sigma",
+   "status": "killed",
+   "seconds": 9.3,
+   "caught_by": "tests\\test_detectors.py:26: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M44",
+   "file": "src/envqa/detectors.py",
+   "bug": "trailing median includes the current value",
+   "status": "killed",
+   "seconds": 7.7,
+   "caught_by": "tests\\test_detectors.py:26: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M45",
+   "file": "src/envqa/detectors.py",
+   "bug": "CUSUM not reset after an alarm",
+   "status": "killed",
+   "seconds": 8.6,
+   "caught_by": "tests\\test_detectors.py:41: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M46",
+   "file": "src/envqa/detectors.py",
+   "bug": "persistence one step short",
+   "status": "killed",
+   "seconds": 8.8,
+   "caught_by": "tests\\test_detectors.py:52: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M47",
+   "file": "src/envqa/airqa.py",
+   "bug": "revision threshold exclusive",
+   "status": "killed",
+   "seconds": 11.2,
+   "caught_by": "tests\\test_airqa.py:50: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M48",
+   "file": "src/envqa/airqa.py",
+   "bug": "band rule needs four regions",
+   "status": "killed",
+   "seconds": 9.5,
+   "caught_by": "tests\\test_airqa.py:86: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M49",
+   "file": "src/envqa/airqa.py",
+   "bug": "episode CUSUM not floored at zero",
+   "status": "killed",
+   "seconds": 8.7,
+   "caught_by": "tests\\test_airqa.py:93: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M50",
+   "file": "src/envqa/airqa.py",
+   "bug": "baseline window misaligned",
+   "status": "killed",
+   "seconds": 9.5,
+   "caught_by": "tests\\test_airqa.py:101: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M51",
+   "file": "src/envqa/water.py",
+   "bug": "clock repair leaves a duplicate minute",
+   "status": "killed",
+   "seconds": 9.0,
+   "caught_by": "tests\\test_water.py:16: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M52",
+   "file": "src/envqa/water.py",
+   "bug": "water rate limit multiple",
+   "status": "killed",
+   "seconds": 8.8,
+   "caught_by": "tests\\test_water.py:72: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M53",
+   "file": "src/envqa/isd.py",
+   "bug": "BKN mapped to 8/10",
+   "status": "killed",
+   "seconds": 8.5,
+   "caught_by": "tests\\test_isd_met.py:37: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M54",
+   "file": "src/envqa/isd.py",
+   "bug": "total cover from the lowest layer amount",
+   "status": "killed",
+   "seconds": 8.9,
+   "caught_by": "E       AssertionError: assert 2.0 == 7",
+   "reason": ""
+  },
+  {
+   "id": "M55",
+   "file": "src/envqa/isd.py",
+   "bug": "scattered layer counted as ceiling",
+   "status": "killed",
+   "seconds": 9.8,
+   "caught_by": "E       AssertionError: assert 4572.0 == 9144",
+   "reason": ""
+  },
+  {
+   "id": "M56",
+   "file": "src/envqa/isd.py",
+   "bug": "ISD wind speed scaling factor ignored",
+   "status": "killed",
+   "seconds": 10.7,
+   "caught_by": "tests\\test_isd_met.py:26: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M57",
+   "file": "src/envqa/met.py",
+   "bug": "hourly completeness rule",
+   "status": "killed",
+   "seconds": 9.4,
+   "caught_by": "E       AssertionError: assert (np.False_)",
+   "reason": ""
+  },
+  {
+   "id": "M58",
+   "file": "src/envqa/met.py",
+   "bug": "wind speed left in knots",
+   "status": "killed",
+   "seconds": 8.0,
+   "caught_by": "tests\\test_isd_met.py:94: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M59",
+   "file": "src/envqa/inventory.py",
+   "bug": "land fraction not normalised",
+   "status": "killed",
+   "seconds": 9.2,
+   "caught_by": "tests\\test_inventory_provenance.py:39: AssertionError",
+   "reason": ""
+  },
+  {
+   "id": "M60",
+   "file": "src/envqa/airqa.py",
+   "bug": "concentration rounding ignored in the PSI check",
+   "status": "killed",
+   "seconds": 7.6,
+   "caught_by": "tests\\test_psi.py:67: AssertionError",
+   "reason": ""
+  }
+ ]
+}

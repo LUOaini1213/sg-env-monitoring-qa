@@ -1,0 +1,14 @@
+parameter,value,unit,label,source,note
+name,hypothetical gas-turbine stack,,ILLUSTRATIVE,,"Not a real facility. Placed at an arbitrary point on Jurong Island next to the Banyan Road weather station so that the station's wind applies"
+latitude,1.2640,deg N,ILLUSTRATIVE,,arbitrary location (WGS84)
+longitude,103.6700,deg E,ILLUSTRATIVE,,arbitrary location (WGS84)
+stack_height,60,m,ASSUMPTION,,"typical order for a heat-recovery steam generator stack; varied +-20% in the sensitivity analysis"
+stack_diameter,5.0,m,ASSUMPTION,,inner diameter at the top; varied +-20%
+exit_velocity,18,m/s,ASSUMPTION,,"varied +-20%"
+exit_temperature,373,K,ASSUMPTION,,"100 degC flue gas after heat recovery; varied +-20 K"
+fuel_input,1000,MMBtu/h,ASSUMPTION,,"about 293 MW thermal input, natural gas, full load"
+nox_emission_factor,0.099,lb/MMBtu,REAL,"US EPA AP-42 Table 3.1-1 (04/00), natural-gas turbines, lean-premix, rating D",https://www.epa.gov/sites/default/files/2020-10/documents/c03s01.pdf
+nox_emission_rate,12.47,g/s,DERIVED,"fuel_input x nox_emission_factor","0.099 lb/MMBtu x 1000 MMBtu/h = 99 lb/h = 12.47 g/s (453.592 g/lb, 3600 s/h); NOx expressed as NO2"
+no2_to_nox,1.0,ratio,ASSUMPTION,"US EPA Tier 1 approach","all NOx assumed to be NO2 (conservative screening)"
+receptor_height,0,m,ASSUMPTION,,ground-level receptors
+dispersion,urban,,ASSUMPTION,"ISC3 urban option (Briggs/McElroy-Pooler)","industrial and urban land use around the source; rural tested in the sensitivity analysis"

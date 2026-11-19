@@ -1,0 +1,47 @@
+{
+ "year": 2024,
+ "hours": 8784,
+ "usable_hours": 8435,
+ "usable_share": 0.9602686703096539,
+ "station_order": [
+  "S117",
+  "S44",
+  "S115",
+  "S116"
+ ],
+ "station_corr_wind_speed": {
+  "S115": 0.5580251614626466,
+  "S116": 0.3972202003483253,
+  "S44": 0.6849228117124446
+ },
+ "hours_by_station": {
+  "S117": 8215,
+  "S115": 527,
+  "S44": 11,
+  "S116": 5
+ },
+ "metar_hours_top_of_hour": 8378,
+ "cover_filled_from_nearest_metar": 83,
+ "ceiling_isd_vs_layers_agreement": 0.6778765313475859,
+ "stability_frequency": {
+  "A": 0.07895672791938352,
+  "B": 0.24445761707172495,
+  "C": 0.08595139300533491,
+  "D": 0.027030231179608774,
+  "E": 0.16490812092471843,
+  "F": 0.39869590989922943
+ },
+ "stability_share_stable_EF": 0.5636040308239478,
+ "stability_changed_by_isd_ceiling_field": 0.05927682276229994,
+ "mean_wind_speed_ms": 1.9036244335819237,
+ "calm_threshold_ms": 1.0,
+ "calm_share_below_1ms": 0.1597222222222222,
+ "s24_vs_changi_metar_wind": {
+  "hours": 731,
+  "corr": 0.8743819068873249,
+  "mean_s24": 3.597133048065181,
+  "mean_metar": 4.611901504787962
+ },
+ "night_share": 0.5833333333333334,
+ "changi_distance_km": 37.271337807923615
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "name": "annual_co_max8h",
+  "dataset_id": "d_fdf8b7d640136ddd3bf461abf33d9b40",
+  "file": "annual_co_max8h.csv",
+  "bytes": 253,
+  "sha256": "13b4b5a5b7957e3570c45978e3de1a2b5b323f78e5218f6038a5edd736921db1",
+  "retrieved_at": "2026-11-17T16:52:17+00:00",
+  "title": "Air Pollutant - Carbon Monoxide  (Maximum 8-Hour Mean)",
+  "last_updated": "2026-03-27T16:37:32+08:00",
+  "coverage_start": "2000-01-01T08:00:00+08:00",
+  "coverage_end": "2025-12-31T23:59:59+08:00"
+ },
+ {
+  "name": "annual_no2_mean",
+  "dataset_id": "d_88dcbdd26f7adbb5a469491378abfedc",
+  "file": "annual_no2_mean.csv",
+  "bytes": 443,
+  "sha256": "5631bc222b34d539fa335b7500571d0f7b7b86f167b923d64a450991f1f8be8c",
+  "retrieved_at": "2026-11-17T16:51:28+00:00",
+  "title": "Air Pollutant - Nitrogen Dioxide",
+  "last_updated": "2026-10-28T15:44:01+08:00",
+  "coverage_start": "2000-01-01T08:00:00+08:00",
+  "coverage_end": "2025-01-01T08:00:00+08:00"
+ },
+ {
+  "name": "annual_o3_max8h",
+  "dataset_id": "d_12e90ff1178704ebd56dc2fff04eef56",
+  "file": "annual_o3_max8h.csv",
+  "bytes": 264,
+  "sha256": "9d60b456e66ca27597953c1c0bbf6a51b7b6de7142a9230016a5e8f6962ef4b5",
+  "retrieved_at": "2026-11-17T16:52:05+00:00",
+  "title": "Air Pollutant - Ozone (Maximum 8-hour Mean)",
+  "last_updated": "2026-03-27T16:26:12+08:00",
+  "coverage_start": "2000-01-01T08:00:00+08:00",
+  "coverage_end": "2025-12-31T23:59:59+08:00"
+ },
+ {
+  "name": "annual_pm10_p99_24h",
+  "dataset_id": "d_dc29ecdc06f1f2b42c3dd06dd1ab8e6b",
+  "file": "annual_pm10_p99_24h.csv",
+  "bytes": 242,
+  "sha256": "ebf2fc102f29333a683e84d78a721535e2b0279a744cd80bfddb78f8261964ee",
+  "retrieved_at": "2026-11-17T16:51:53+00:00",
+  "title": "Air Pollutant - Particulate Matter PM10 (24-hr Mean -99th Percentile)",
+  "last_updated": "2026-03-27T16:45:06+08:00",
+  "coverage_start": "2000-01-01T08:00:00+08:00",
+  "coverage_end": "2025-12-31T23:59:59+08:00"
+ },
+ {
+  "name": "annual_pm25_mean",
+  "dataset_id": "d_397fe8de643aea9927bdee32e49307ff",
+  "file": "annual_pm25_mean.csv",
+  "bytes": 207,
+  "sha256": "e92ee6c2981a422b87934977b176b98825fe43fe13406bea4f9be38c7d73d597",
+  "retrieved_at": "2026-11-17T16:51:16+00:00",
+  "title": "Air Pollutant - Particulate Matter PM2.5",
+  "last_updated": "2026-04-01T10:34:04+08:00",
+  "coverage_start": "2002-01-01T08:00:00+08:00",
+  "coverage_end": "2025-12-31T23:59:59+08:00"
+ },
+ {
+  "name": "annual_so2_max24h",
+  "dataset_id": "d_ec484d9610a22c57fa873b14f9baa57a",
+  "file": "annual_so2_max24h.csv",
+  "bytes": 252,
+  "sha256": "bc763aa6e403b3ebd1cec3ec82470f63edbbfe17a4ccd8345a3fc924e1b342a5",
+  "retrieved_at": "2026-11-17T16:51:40+00:00",
+  "title": "Air Pollutant - Sulphur Dioxide (Maximum 24-hour Mean)",
+  "last_updated": "2026-03-27T16:42:42+08:00",
+  "coverage_start": "2000-01-01T08:00:00+08:00",
+  "coverage_end": "2025-12-31T23:59:59+08:00"
+ },
+ {
+  "name": "historical_1hr_pm25",
+  "dataset_id": "d_6c0d5fc34838b12472475fdb73c0af29",
+  "file": "historical_1hr_pm25.csv",
+  "bytes": 3150004,
+  "sha256": "2fb76e1c4e4208e92f49670602e303c86e21eaa3704651633323e50f51015de4",
+  "retrieved_at": "2026-11-17T16:50:51+00:00",
+  "title": "Historical 1-hr PM2.5",
+  "last_updated": "2026-10-20T09:57:58+08:00",
+  "coverage_start": "2014-04-01T08:00:00+08:00",
+  "coverage_end": "2026-09-30T23:59:59+08:00"
+ },
+ {
+  "name": "historical_24hr_psi",
+  "dataset_id": "d_b4cf557f8750260d229c49fd768e11ed",
+  "file": "historical_24hr_psi.csv",
+  "bytes": 3350792,
+  "sha256": "7f3a842f05dcdb0296df2934b9f5b388d6dfcffdd1a68dd29dec8c69bcf1564f",
+  "retrieved_at": "2026-11-17T16:51:03+00:00",
+  "title": "Historical 24-hr PSI",
+  "last_updated": "2026-10-20T09:37:50+08:00",
+  "coverage_start": "2014-04-01T08:00:00+08:00",
+  "coverage_end": "2026-09-30T23:59:59+08:00"
+ },
+ {
+  "name": "mp2019_region_boundary",
+  "dataset_id": "d_bf4d24df9129d5a8ff8cf82e20959ee0",
+  "file": "mp2019_region_boundary.geojson",
+  "bytes": 1477466,
+  "sha256": "2ac87b6da63c39d6311c7bc018aafddbffcfa18fd8faed09243207c9b502627d",
+  "retrieved_at": "2026-11-17T17:36:54+00:00",
+  "title": "Master Plan 2019 Region Boundary (No Sea) (GEOJSON)",
+  "last_updated": "2025-12-03T10:07:59+08:00",
+  "coverage_start": "2019-12-23T00:00:00+08:00",
+  "coverage_end": null
+ }
+]

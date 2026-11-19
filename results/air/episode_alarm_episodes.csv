@@ -1,0 +1,153 @@
+method,start,end,length,true_alarm,event_id,period,peak_median_pm25
+NEA band rule (>55 in 3+ regions),2014-09-15 01:00:00,2014-09-15 02:00:00,2,True,H2014-09,train,62.0
+NEA band rule (>55 in 3+ regions),2014-09-15 05:00:00,2014-09-15 07:00:00,3,True,H2014-09,train,68.0
+NEA band rule (>55 in 3+ regions),2014-09-17 20:00:00,2014-09-17 20:00:00,1,True,H2014-09,train,58.0
+NEA band rule (>55 in 3+ regions),2014-09-18 08:00:00,2014-09-18 10:00:00,3,True,H2014-09,train,56.0
+NEA band rule (>55 in 3+ regions),2014-09-18 13:00:00,2014-09-18 16:00:00,4,True,H2014-09,train,67.0
+NEA band rule (>55 in 3+ regions),2014-09-18 21:00:00,2014-09-18 23:00:00,3,True,H2014-09,train,59.0
+NEA band rule (>55 in 3+ regions),2014-09-19 06:00:00,2014-09-19 09:00:00,4,True,H2014-09,train,62.0
+NEA band rule (>55 in 3+ regions),2014-09-21 19:00:00,2014-09-21 21:00:00,3,True,H2014-09,train,99.0
+NEA band rule (>55 in 3+ regions),2014-09-22 06:00:00,2014-09-22 08:00:00,3,False,,train,68.0
+NEA band rule (>55 in 3+ regions),2014-09-28 15:00:00,2014-09-28 15:00:00,1,False,,train,56.0
+NEA band rule (>55 in 3+ regions),2014-10-06 12:00:00,2014-10-07 02:00:00,15,True,H2014-10,train,119.0
+NEA band rule (>55 in 3+ regions),2014-10-08 20:00:00,2014-10-08 21:00:00,2,False,,train,66.0
+NEA band rule (>55 in 3+ regions),2014-10-11 14:00:00,2014-10-11 15:00:00,2,False,,train,62.0
+NEA band rule (>55 in 3+ regions),2014-10-11 22:00:00,2014-10-12 03:00:00,6,False,,train,66.0
+NEA band rule (>55 in 3+ regions),2014-10-19 09:00:00,2014-10-19 09:00:00,1,False,,train,56.0
+NEA band rule (>55 in 3+ regions),2014-10-19 11:00:00,2014-10-19 11:00:00,1,False,,train,66.0
+NEA band rule (>55 in 3+ regions),2014-10-19 13:00:00,2014-10-19 13:00:00,1,False,,train,64.0
+NEA band rule (>55 in 3+ regions),2014-10-19 17:00:00,2014-10-19 17:00:00,1,False,,train,64.0
+NEA band rule (>55 in 3+ regions),2014-10-20 07:00:00,2014-10-20 10:00:00,4,False,,train,73.0
+NEA band rule (>55 in 3+ regions),2014-11-02 14:00:00,2014-11-03 02:00:00,13,False,,train,84.0
+NEA band rule (>55 in 3+ regions),2014-11-03 07:00:00,2014-11-03 11:00:00,5,False,,train,78.0
+NEA band rule (>55 in 3+ regions),2015-03-20 15:00:00,2015-03-20 19:00:00,5,False,,train,61.0
+NEA band rule (>55 in 3+ regions),2015-08-19 19:00:00,2015-08-19 19:00:00,1,False,,train,63.0
+NEA band rule (>55 in 3+ regions),2015-08-20 15:00:00,2015-08-20 15:00:00,1,False,,train,61.0
+NEA band rule (>55 in 3+ regions),2015-08-20 17:00:00,2015-08-20 17:00:00,1,False,,train,63.0
+NEA band rule (>55 in 3+ regions),2015-08-23 15:00:00,2015-08-23 15:00:00,1,False,,train,62.0
+NEA band rule (>55 in 3+ regions),2015-08-25 13:00:00,2015-08-25 13:00:00,1,False,,train,56.0
+NEA band rule (>55 in 3+ regions),2015-08-25 18:00:00,2015-08-25 18:00:00,1,False,,train,58.0
+NEA band rule (>55 in 3+ regions),2015-09-01 20:00:00,2015-09-01 20:00:00,1,False,,train,56.0
+NEA band rule (>55 in 3+ regions),2015-09-03 09:00:00,2015-09-03 13:00:00,5,False,,train,62.0
+NEA band rule (>55 in 3+ regions),2015-09-05 08:00:00,2015-09-05 13:00:00,6,False,,train,69.0
+NEA band rule (>55 in 3+ regions),2015-09-06 03:00:00,2015-09-06 05:00:00,3,False,,train,60.0
+NEA band rule (>55 in 3+ regions),2015-09-06 14:00:00,2015-09-06 16:00:00,3,False,,train,70.0
+NEA band rule (>55 in 3+ regions),2015-09-07 15:00:00,2015-09-07 21:00:00,7,True,H2015-09,train,80.0
+NEA band rule (>55 in 3+ regions),2015-09-08 13:00:00,2015-09-08 20:00:00,8,True,H2015-09,train,91.0
+NEA band rule (>55 in 3+ regions),2015-09-09 14:00:00,2015-09-09 14:00:00,1,True,H2015-09,train,60.0
+NEA band rule (>55 in 3+ regions),2015-09-10 02:00:00,2015-09-11 05:00:00,28,True,H2015-09,train,199.0
+NEA band rule (>55 in 3+ regions),2015-09-11 12:00:00,2015-09-11 14:00:00,3,True,H2015-09,train,73.0
+NEA band rule (>55 in 3+ regions),2015-09-12 12:00:00,2015-09-12 21:00:00,10,True,H2015-09,train,108.0
+NEA band rule (>55 in 3+ regions),2015-09-12 23:00:00,2015-09-12 23:00:00,1,True,H2015-09,train,59.0
+NEA band rule (>55 in 3+ regions),2015-09-13 01:00:00,2015-09-14 04:00:00,28,True,H2015-09,train,178.0
+NEA band rule (>55 in 3+ regions),2015-09-14 13:00:00,2015-09-15 02:00:00,14,True,H2015-09,train,279.0
+NEA band rule (>55 in 3+ regions),2015-09-15 05:00:00,2015-09-15 09:00:00,5,True,H2015-09,train,68.0
+NEA band rule (>55 in 3+ regions),2015-09-15 11:00:00,2015-09-16 03:00:00,17,True,H2015-09,train,105.0
+NEA band rule (>55 in 3+ regions),2015-09-16 13:00:00,2015-09-16 17:00:00,5,True,H2015-09,train,97.0
+NEA band rule (>55 in 3+ regions),2015-09-18 16:00:00,2015-09-19 16:00:00,25,True,H2015-09,train,130.0
+NEA band rule (>55 in 3+ regions),2015-09-22 12:00:00,2015-09-22 18:00:00,7,True,H2015-09,train,124.0
+NEA band rule (>55 in 3+ regions),2015-09-23 11:00:00,2015-09-25 10:00:00,48,True,H2015-09,train,295.0
+NEA band rule (>55 in 3+ regions),2015-09-25 15:00:00,2015-09-25 21:00:00,7,True,H2015-09,train,130.0
+NEA band rule (>55 in 3+ regions),2015-09-26 00:00:00,2015-09-26 01:00:00,2,True,H2015-09,train,64.0
+NEA band rule (>55 in 3+ regions),2015-09-27 13:00:00,2015-09-30 08:00:00,68,True,H2015-09,train,242.0
+NEA band rule (>55 in 3+ regions),2015-09-30 10:00:00,2015-10-02 06:00:00,45,True,H2015-09,train,187.0
+NEA band rule (>55 in 3+ regions),2015-10-02 09:00:00,2015-10-02 19:00:00,11,True,H2015-09,train,88.0
+NEA band rule (>55 in 3+ regions),2015-10-02 21:00:00,2015-10-03 21:00:00,25,True,H2015-09,train,207.0
+NEA band rule (>55 in 3+ regions),2015-10-04 17:00:00,2015-10-04 22:00:00,6,True,H2015-09,train,70.0
+NEA band rule (>55 in 3+ regions),2015-10-05 03:00:00,2015-10-07 07:00:00,53,True,H2015-09,train,145.0
+NEA band rule (>55 in 3+ regions),2015-10-09 11:00:00,2015-10-09 15:00:00,5,True,H2015-09,train,66.0
+NEA band rule (>55 in 3+ regions),2015-10-10 11:00:00,2015-10-10 11:00:00,1,True,H2015-09,train,57.0
+NEA band rule (>55 in 3+ regions),2015-10-11 12:00:00,2015-10-11 12:00:00,1,True,H2015-09,train,60.0
+NEA band rule (>55 in 3+ regions),2015-10-11 14:00:00,2015-10-12 05:00:00,16,True,H2015-09,train,71.0
+NEA band rule (>55 in 3+ regions),2015-10-12 07:00:00,2015-10-12 09:00:00,3,True,H2015-09,train,61.0
+NEA band rule (>55 in 3+ regions),2015-10-12 13:00:00,2015-10-12 18:00:00,6,True,H2015-09,train,67.0
+NEA band rule (>55 in 3+ regions),2015-10-12 20:00:00,2015-10-13 18:00:00,23,True,H2015-09,train,111.0
+NEA band rule (>55 in 3+ regions),2015-10-13 20:00:00,2015-10-13 22:00:00,3,True,H2015-09,train,66.0
+NEA band rule (>55 in 3+ regions),2015-10-14 02:00:00,2015-10-14 07:00:00,6,True,H2015-09,train,62.0
+NEA band rule (>55 in 3+ regions),2015-10-14 09:00:00,2015-10-14 10:00:00,2,True,H2015-09,train,56.0
+NEA band rule (>55 in 3+ regions),2015-10-16 02:00:00,2015-10-16 19:00:00,18,True,H2015-09,train,101.0
+NEA band rule (>55 in 3+ regions),2015-10-17 05:00:00,2015-10-17 10:00:00,6,True,H2015-09,train,65.0
+NEA band rule (>55 in 3+ regions),2015-10-17 15:00:00,2015-10-17 15:00:00,1,True,H2015-09,train,56.0
+NEA band rule (>55 in 3+ regions),2015-10-18 11:00:00,2015-10-19 13:00:00,27,True,H2015-09,train,140.0
+NEA band rule (>55 in 3+ regions),2015-10-19 22:00:00,2015-10-20 06:00:00,9,True,H2015-09,train,138.0
+NEA band rule (>55 in 3+ regions),2015-10-20 23:00:00,2015-10-21 10:00:00,12,True,H2015-09,train,109.0
+NEA band rule (>55 in 3+ regions),2015-10-21 13:00:00,2015-10-21 18:00:00,6,True,H2015-09,train,86.0
+NEA band rule (>55 in 3+ regions),2015-10-21 20:00:00,2015-10-21 20:00:00,1,True,H2015-09,train,58.0
+NEA band rule (>55 in 3+ regions),2015-10-21 22:00:00,2015-10-21 22:00:00,1,True,H2015-09,train,57.0
+NEA band rule (>55 in 3+ regions),2015-10-23 08:00:00,2015-10-27 19:00:00,108,True,H2015-09,train,206.0
+NEA band rule (>55 in 3+ regions),2015-10-27 22:00:00,2015-10-27 22:00:00,1,True,H2015-09,train,56.0
+NEA band rule (>55 in 3+ regions),2015-10-28 02:00:00,2015-10-28 02:00:00,1,True,H2015-09,train,63.0
+NEA band rule (>55 in 3+ regions),2015-10-28 04:00:00,2015-10-28 05:00:00,2,True,H2015-09,train,60.0
+NEA band rule (>55 in 3+ regions),2015-11-05 00:00:00,2015-11-05 00:00:00,1,False,,train,59.0
+NEA band rule (>55 in 3+ regions),2015-11-05 23:00:00,2015-11-05 23:00:00,1,False,,train,56.0
+NEA band rule (>55 in 3+ regions),2015-11-09 12:00:00,2015-11-09 12:00:00,1,False,,train,60.0
+NEA band rule (>55 in 3+ regions),2015-11-09 17:00:00,2015-11-09 22:00:00,6,False,,train,70.0
+NEA band rule (>55 in 3+ regions),2016-03-31 20:00:00,2016-03-31 20:00:00,1,False,,train,57.0
+NEA band rule (>55 in 3+ regions),2016-08-26 11:00:00,2016-08-26 20:00:00,10,True,H2016-08,train,172.0
+NEA band rule (>55 in 3+ regions),2016-08-26 23:00:00,2016-08-27 00:00:00,2,True,H2016-08,train,81.0
+NEA band rule (>55 in 3+ regions),2016-08-27 13:00:00,2016-08-27 13:00:00,1,False,,train,60.0
+NEA band rule (>55 in 3+ regions),2016-08-28 20:00:00,2016-08-28 23:00:00,4,False,,train,67.0
+NEA band rule (>55 in 3+ regions),2017-04-21 01:00:00,2017-04-21 02:00:00,2,False,,train,57.0
+NEA band rule (>55 in 3+ regions),2017-04-21 04:00:00,2017-04-21 05:00:00,2,False,,train,63.0
+NEA band rule (>55 in 3+ regions),2019-09-09 00:00:00,2019-09-09 00:00:00,1,True,H2019-09,test,58.0
+NEA band rule (>55 in 3+ regions),2019-09-10 02:00:00,2019-09-10 02:00:00,1,True,H2019-09,test,56.0
+NEA band rule (>55 in 3+ regions),2019-09-10 07:00:00,2019-09-10 07:00:00,1,True,H2019-09,test,57.0
+NEA band rule (>55 in 3+ regions),2019-09-10 15:00:00,2019-09-10 15:00:00,1,True,H2019-09,test,59.0
+NEA band rule (>55 in 3+ regions),2019-09-12 16:00:00,2019-09-12 17:00:00,2,True,H2019-09,test,60.0
+NEA band rule (>55 in 3+ regions),2019-09-13 13:00:00,2019-09-13 19:00:00,7,True,H2019-09,test,64.0
+NEA band rule (>55 in 3+ regions),2019-09-14 12:00:00,2019-09-15 03:00:00,16,True,H2019-09,test,111.0
+NEA band rule (>55 in 3+ regions),2019-09-15 17:00:00,2019-09-15 17:00:00,1,True,H2019-09,test,56.0
+NEA band rule (>55 in 3+ regions),2019-09-15 19:00:00,2019-09-15 19:00:00,1,True,H2019-09,test,56.0
+NEA band rule (>55 in 3+ regions),2019-09-16 15:00:00,2019-09-16 20:00:00,6,True,H2019-09,test,75.0
+NEA band rule (>55 in 3+ regions),2019-09-17 09:00:00,2019-09-17 18:00:00,10,True,H2019-09,test,86.0
+NEA band rule (>55 in 3+ regions),2019-09-17 20:00:00,2019-09-17 20:00:00,1,True,H2019-09,test,58.0
+NEA band rule (>55 in 3+ regions),2019-09-18 03:00:00,2019-09-19 04:00:00,26,True,H2019-09,test,116.0
+NEA band rule (>55 in 3+ regions),2019-09-21 00:00:00,2019-09-21 07:00:00,8,True,H2019-09,test,93.0
+NEA band rule (>55 in 3+ regions),2019-09-21 13:00:00,2019-09-21 13:00:00,1,True,H2019-09,test,57.0
+NEA band rule (>55 in 3+ regions),2019-09-22 04:00:00,2019-09-23 01:00:00,22,True,H2019-09,test,99.0
+NEA band rule (>55 in 3+ regions),2019-09-23 04:00:00,2019-09-23 04:00:00,1,True,H2019-09,test,57.0
+NEA band rule (>55 in 3+ regions),2019-09-23 12:00:00,2019-09-23 14:00:00,3,True,H2019-09,test,68.0
+NEA band rule (>55 in 3+ regions),2019-09-24 11:00:00,2019-09-24 12:00:00,2,True,H2019-09,test,57.0
+NEA band rule (>55 in 3+ regions),2019-11-13 00:00:00,2019-11-13 00:00:00,1,False,,test,56.0
+NEA band rule (>55 in 3+ regions),2019-11-13 04:00:00,2019-11-13 04:00:00,1,False,,test,59.0
+NEA band rule (>55 in 3+ regions),2019-11-13 18:00:00,2019-11-13 18:00:00,1,False,,test,56.0
+NEA band rule (>55 in 3+ regions),2023-10-06 20:00:00,2023-10-06 21:00:00,2,True,H2023-10,test,62.0
+NEA band rule (>55 in 3+ regions),2023-10-07 06:00:00,2023-10-07 07:00:00,2,True,H2023-10,test,59.0
+NEA band rule (>55 in 3+ regions),2023-10-07 10:00:00,2023-10-07 15:00:00,6,True,H2023-10,test,66.0
+NEA band rule (>55 in 3+ regions),2023-10-07 17:00:00,2023-10-07 20:00:00,4,True,H2023-10,test,76.0
+NEA band rule (>55 in 3+ regions),2023-11-12 05:00:00,2023-11-12 05:00:00,1,False,,test,59.0
+NEA band rule (>55 in 3+ regions),2024-10-31 06:00:00,2024-10-31 07:00:00,2,False,,test,58.0
+NEA band rule (>55 in 3+ regions),2026-09-03 11:00:00,2026-09-03 11:00:00,1,True,H2026-09,test,58.0
+NEA band rule (>55 in 3+ regions),2026-09-04 08:00:00,2026-09-04 08:00:00,1,True,H2026-09,test,58.0
+NEA band rule (>55 in 3+ regions),2026-09-04 10:00:00,2026-09-04 10:00:00,1,True,H2026-09,test,58.0
+NEA band rule (>55 in 3+ regions),2026-09-04 14:00:00,2026-09-04 17:00:00,4,True,H2026-09,test,69.0
+NEA band rule (>55 in 3+ regions),2026-09-04 19:00:00,2026-09-04 23:00:00,5,True,H2026-09,test,60.0
+NEA band rule (>55 in 3+ regions),2026-09-06 16:00:00,2026-09-06 17:00:00,2,True,H2026-09,test,57.0
+NEA band rule (>55 in 3+ regions),2026-09-06 23:00:00,2026-09-07 00:00:00,2,True,H2026-09,test,57.0
+NEA band rule (>55 in 3+ regions),2026-09-14 07:00:00,2026-09-15 03:00:00,21,True,H2026-09,test,97.0
+NEA band rule (>55 in 3+ regions),2026-09-15 13:00:00,2026-09-15 18:00:00,6,True,H2026-09,test,70.0
+NEA band rule (>55 in 3+ regions),2026-09-17 11:00:00,2026-09-17 13:00:00,3,True,H2026-09,test,72.0
+NEA band rule (>55 in 3+ regions),2026-09-17 18:00:00,2026-09-17 20:00:00,3,True,H2026-09,test,66.0
+NEA band rule (>55 in 3+ regions),2026-09-17 22:00:00,2026-09-17 22:00:00,1,True,H2026-09,test,58.0
+NEA band rule (>55 in 3+ regions),2026-09-19 11:00:00,2026-09-19 16:00:00,6,True,H2026-09,test,109.0
+NEA band rule (>55 in 3+ regions),2026-09-20 03:00:00,2026-09-20 03:00:00,1,True,H2026-09,test,56.0
+NEA band rule (>55 in 3+ regions),2026-09-26 19:00:00,2026-09-27 03:00:00,9,True,H2026-09,test,104.0
+NEA band rule (>55 in 3+ regions),2026-09-28 13:00:00,2026-09-29 12:00:00,24,True,H2026-09,test,121.0
+NEA band rule (>55 in 3+ regions),2026-09-29 15:00:00,2026-09-29 15:00:00,1,True,H2026-09,test,58.0
+NEA band rule (>55 in 3+ regions),2026-09-29 19:00:00,2026-09-30 12:00:00,18,True,H2026-09,test,82.0
+NEA band rule (>55 in 3+ regions),2026-09-30 15:00:00,2026-09-30 15:00:00,1,True,H2026-09,test,58.0
+robust CUSUM,2014-09-19 02:00:00,2014-09-19 22:00:00,21,True,H2014-09,train,62.0
+robust CUSUM,2014-10-07 02:00:00,2014-10-07 02:00:00,1,True,H2014-10,train,88.0
+robust CUSUM,2015-03-21 13:00:00,2015-03-22 20:00:00,32,False,,train,51.0
+robust CUSUM,2015-08-25 16:00:00,2015-08-26 05:00:00,14,False,,train,58.0
+robust CUSUM,2015-09-10 21:00:00,2015-09-11 22:00:00,26,True,H2015-09,train,199.0
+robust CUSUM,2015-09-13 12:00:00,2015-09-16 23:00:00,84,True,H2015-09,train,279.0
+robust CUSUM,2015-09-24 06:00:00,2015-09-27 00:00:00,67,True,H2015-09,train,295.0
+robust CUSUM,2015-09-29 08:00:00,2015-10-02 19:00:00,84,True,H2015-09,train,203.0
+robust CUSUM,2015-10-03 18:00:00,2015-10-03 20:00:00,3,True,H2015-09,train,198.0
+robust CUSUM,2016-08-26 14:00:00,2016-08-29 23:00:00,82,True,H2016-08,train,139.0
+robust CUSUM,2017-04-21 03:00:00,2017-04-21 10:00:00,8,False,,train,63.0
+robust CUSUM,2019-09-14 22:00:00,2019-09-16 02:00:00,29,True,H2019-09,test,87.0
+robust CUSUM,2019-09-18 12:00:00,2019-09-19 20:00:00,33,True,H2019-09,test,116.0
+robust CUSUM,2023-10-07 12:00:00,2023-10-08 16:00:00,29,True,H2023-10,test,76.0
+robust CUSUM,2025-03-26 11:00:00,2025-03-28 13:00:00,51,False,,test,37.0

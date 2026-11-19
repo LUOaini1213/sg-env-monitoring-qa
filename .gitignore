@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# raw downloads live outside the repository (see src/envqa/config.py, SGENV_CACHE)
+data_cache/
+*.nc
+*.tmp
+mutation_work/

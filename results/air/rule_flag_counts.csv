@@ -1,0 +1,10 @@
+channel,code,flags
+feed,MISSING,17499
+feed,REGION_COPY,562
+feed,REGION_DEV,138
+feed,FLAT,129
+feed,RATE,22
+archive,REGION_COPY,626
+archive,REGION_DEV,137
+archive,RATE,97
+archive,FLAT,13

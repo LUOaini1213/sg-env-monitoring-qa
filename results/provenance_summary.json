@@ -1,0 +1,31 @@
+{
+ "inputs": 22,
+ "inputs_by_label": {
+  "REAL": 12,
+  "DERIVED": 4,
+  "ASSUMPTION": 3,
+  "ILLUSTRATIVE": 1,
+  "SYNTHETIC": 2
+ },
+ "inventory_rows_by_label": {
+  "REAL": 1235,
+  "DERIVED": 58,
+  "ASSUMPTION": 3,
+  "ILLUSTRATIVE": 0,
+  "SYNTHETIC": 0
+ },
+ "published_figures_by_label": {
+  "REAL": 9,
+  "DERIVED": 0,
+  "ASSUMPTION": 0,
+  "ILLUSTRATIVE": 0,
+  "SYNTHETIC": 0
+ },
+ "source_parameters_by_label": {
+  "REAL": 1,
+  "DERIVED": 1,
+  "ASSUMPTION": 8,
+  "ILLUSTRATIVE": 3,
+  "SYNTHETIC": 0
+ }
+}

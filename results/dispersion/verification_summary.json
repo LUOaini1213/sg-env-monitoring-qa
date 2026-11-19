@@ -1,0 +1,13 @@
+{
+ "checks": 58,
+ "passed": 58,
+ "screen3_checks": 42,
+ "turner_checks": 15,
+ "printed_checks": 46,
+ "printed_max_abs_rel_error": 0.028593959458266593,
+ "screen3_max_abs_rel_error": 0.0012673340017244072,
+ "turner_problems_max_abs_rel_error": 0.028593959458266593,
+ "turner_problems": 3,
+ "graph_checks": 12,
+ "graph_max_abs_rel_error": 0.03713608215359243
+}

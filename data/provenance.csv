@@ -1,0 +1,23 @@
+input_id,input,where,label,used_for,source,licence,note
+P01,NEA hourly regional PM2.5 archive (Apr 2014 - Sep 2026),cache: datagov_datasets/historical_1hr_pm25.csv,REAL,"air QA, episode detection, revision labels, annual validation",data.gov.sg dataset d_6c0d5fc34838b12472475fdb73c0af29 (NEA),Singapore Open Data Licence,raw file kept outside git; daily aggregates committed in data/derived
+P02,NEA 24-hr PSI archive (Apr 2014 - Sep 2026),cache: datagov_datasets/historical_24hr_psi.csv,REAL,cross-check of the real-time PSI,data.gov.sg dataset d_b4cf557f8750260d229c49fd768e11ed (NEA),Singapore Open Data Licence,
+P03,NEA real-time feed: pm25 and psi endpoints (Feb 2016 - Sep 2026),cache: datagov_v1/pm25 and psi,REAL,"feed QA, detectors, PSI consistency",data.gov.sg v1 real-time API (NEA),Singapore Open Data Licence,one JSON per day plus the 00:00 reading
+P04,NEA annual air pollutant statistics (six tables),cache: datagov_datasets/annual_*.csv,REAL,validation of computed annual means; duplicate-row check,data.gov.sg (NEA),Singapore Open Data Licence,
+P05,"Station weather, 1-minute (2019, Sep-Oct 2023, 2024)",cache: datagov_v1/<variable>,REAL,"met QA, dispersion meteorology, wind-sector analysis",data.gov.sg v1 real-time API (NEA),Singapore Open Data Licence,hourly aggregates committed in data/derived/met_hourly_*.csv
+P06,"Changi Airport surface observations (ISD, 2014-2025)",cache: noaa_isd,REAL,"cloud cover and ceiling for stability classes, wind cross-check",NOAA NCEI Integrated Surface Database,"US government data; WMO Resolution 40 note: non-commercial use of non-US data",only derived hourly cloud and ceiling values are committed
+P07,URA Master Plan 2019 region boundary (no sea),cache: datagov_datasets/mp2019_region_boundary.geojson,REAL,"land mask for receptors, inventory land fractions, maps",data.gov.sg dataset d_bf4d24df9129d5a8ff8cf82e20959ee0 (URA),Singapore Open Data Licence,
+P08,EDGAR v8.1 air pollutant country tables and 0.1-degree grids,cache: edgar_v81,REAL,emissions inventory,EC-JRC EDGAR v8.1 (2024),CC BY 4.0,
+P09,Published 2007 SO2 inventory by category,data/inputs/published_figures.csv,REAL,cross-check of EDGAR,NEA table as reproduced on a third-party blog,quoted figures,secondary source; original NEA page not located
+P10,US EPA AP-42 gas-turbine emission factors,data/inputs/published_figures.csv,REAL,emission rate of the hypothetical source,US EPA AP-42 (stationary gas turbines section),US government work,
+P11,GECCO 2018 drinking-water quality data with event labels,cache: gecco2018,REAL,water QA and event detection,Zenodo DOI 10.5281/zenodo.3884398,CC BY 4.0,"measurements are real; most labelled events were simulated and imputed by the challenge organisers"
+P12,Published worked examples (SCREEN3 guide; Turner 1970; NEA PSI note),src/envqa/verification.py and tests,REAL,verification of the plume and PSI code,US EPA and NEA documents,public domain / quoted figures,
+P13,Haze episode labels,data/events_air.csv,DERIVED,episode detector tuning and test,labelled by the author from NEA advisories and news reports,,dates are the author's reading of public records
+P14,Revision labels (feed value later changed in the archive),computed in src/envqa/airqa.py,DERIVED,fault-detector tuning and test,difference between P03 and P01,,threshold 10 ug/m3 chosen before the first run
+P15,Hourly dispersion meteorology and stability classes,data/derived/met_hourly_2024.csv,DERIVED,dispersion screening,"P05 + P06 via Turner's method",,
+P16,EDGAR grid sums for the Singapore domain,data/inventory/singapore_inventory.csv,DERIVED,inventory,P08 + P07,CC BY 4.0,
+P17,Hypothetical source: stack geometry and fuel input,data/inputs/hypothetical_source.csv,ASSUMPTION,dispersion screening and inventory example,author's assumptions,,
+P18,Hypothetical source location,data/inputs/hypothetical_source.csv,ILLUSTRATIVE,dispersion screening,arbitrary point on Jurong Island,,not a real facility
+P19,"Screening conventions: NO2 = NOx, SCREEN3 mixing-height rule, urban dispersion coefficients, assumed capacity factor",scripts and src/envqa/dispersion.py,ASSUMPTION,dispersion screening and inventory,US EPA screening practice and author's choices,,
+P20,QA rule thresholds,src/envqa/airqa.py and src/envqa/water.py,ASSUMPTION,rule flags,author's a-priori limits (documented in docs/qa_flags.md),,
+P21,Injected faults,generated in src/envqa/airqa.py,SYNTHETIC,detector evaluation,seeded random generator,,never mixed into reported real-data results
+P22,Hand-written test fixtures,tests/fixtures,SYNTHETIC,tests,author,,some fixtures are short real excerpts and are marked REAL in tests/fixtures/README.md

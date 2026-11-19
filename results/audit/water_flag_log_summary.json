@@ -1,0 +1,72 @@
+{
+ "flags": 33689,
+ "by": [
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "isolation forest",
+   "code": "DETECTOR",
+   "n": 2502
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "robust z",
+   "code": "DETECTOR",
+   "n": 1160
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "rule",
+   "code": "FLAT",
+   "n": 17844
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "rule",
+   "code": "MISSING",
+   "n": 9397
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "rule",
+   "code": "RANGE",
+   "n": 66
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "rule",
+   "code": "RATE",
+   "n": 826
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "rule",
+   "code": "TS_BACKWARD",
+   "n": 1
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "rule",
+   "code": "TS_DUPLICATE",
+   "n": 120
+  },
+  {
+   "dataset": "gecco2018",
+   "stage": "water",
+   "method": "rule baseline (range + rate of change)",
+   "code": "DETECTOR",
+   "n": 1773
+  }
+ ],
+ "actions": {
+  "review": 24292,
+  "recorded": 9397
+ }
+}

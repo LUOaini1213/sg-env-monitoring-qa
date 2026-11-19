@@ -1,0 +1,86 @@
+[
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2014/486980-99999-2014.gz",
+  "file": "486980-99999-2014.gz",
+  "bytes": 655912,
+  "sha256": "a68bda0904c747bd008447e52f670dc7d459bb327073001a3de46f3eee8af7fc",
+  "retrieved_at": "2026-11-17T16:50:55+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2015/486980-99999-2015.gz",
+  "file": "486980-99999-2015.gz",
+  "bytes": 643884,
+  "sha256": "1c41b03eabd1ea578f3ff7c84ff766b35d4917fdb04afee050fe6a4738895932",
+  "retrieved_at": "2026-11-17T16:51:02+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2016/486980-99999-2016.gz",
+  "file": "486980-99999-2016.gz",
+  "bytes": 665513,
+  "sha256": "2f81fcc9b29674bde0c3944ed6928823ba7fd8ae1f6742140019b4d3963422dd",
+  "retrieved_at": "2026-11-17T16:51:08+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2017/486980-99999-2017.gz",
+  "file": "486980-99999-2017.gz",
+  "bytes": 678081,
+  "sha256": "1e955118bf9473d5e44510e8f0f245166adbc197b3024f8e41f19732f99a88c9",
+  "retrieved_at": "2026-11-17T16:51:11+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2018/486980-99999-2018.gz",
+  "file": "486980-99999-2018.gz",
+  "bytes": 647302,
+  "sha256": "a1f18291c61e128e895c18d03d7a7b3f36c4d6881c17e7fcfc3d24881d928337",
+  "retrieved_at": "2026-11-17T16:51:18+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2019/486980-99999-2019.gz",
+  "file": "486980-99999-2019.gz",
+  "bytes": 624162,
+  "sha256": "9dfa8176b3aebb6d0c8f36307edaeec96a56bccdda9804510587b01f7caaf9a8",
+  "retrieved_at": "2026-11-17T16:51:20+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2020/486980-99999-2020.gz",
+  "file": "486980-99999-2020.gz",
+  "bytes": 648377,
+  "sha256": "469714d2c661115f60f54e0b372dd0a077f14e24e983e41199e006886e89364a",
+  "retrieved_at": "2026-11-17T16:51:20+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2021/486980-99999-2021.gz",
+  "file": "486980-99999-2021.gz",
+  "bytes": 662465,
+  "sha256": "210b6a07448c826e342d4d1b73567f9ddf9cb5945e4cb8793d58a80019fdd3c2",
+  "retrieved_at": "2026-11-17T16:51:31+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2022/486980-99999-2022.gz",
+  "file": "486980-99999-2022.gz",
+  "bytes": 805891,
+  "sha256": "e4cc9500735b686d2cdbee08a98efb25063b1471389d6d35ab7fe0b3e64341c4",
+  "retrieved_at": "2026-11-17T16:51:33+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2023/486980-99999-2023.gz",
+  "file": "486980-99999-2023.gz",
+  "bytes": 690800,
+  "sha256": "158e7767872b1df03a6f78d721bbd66d7b1eddcf2e9c60dfb669172198ebcd05",
+  "retrieved_at": "2026-11-17T16:51:40+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2024/486980-99999-2024.gz",
+  "file": "486980-99999-2024.gz",
+  "bytes": 652878,
+  "sha256": "ec89fe355665033815d7e17fd06694c9f7b1bb7fe1326653647fa39be9869274",
+  "retrieved_at": "2026-11-17T16:51:41+00:00"
+ },
+ {
+  "url": "https://www.ncei.noaa.gov/pub/data/noaa/2025/486980-99999-2025.gz",
+  "file": "486980-99999-2025.gz",
+  "bytes": 428780,
+  "sha256": "9850bd63686bb7e73d829d9ad4709913cbba277d8dd2287455d9020887f4bf29",
+  "retrieved_at": "2026-11-17T16:51:41+00:00"
+ }
+]

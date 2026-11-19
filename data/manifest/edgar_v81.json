@@ -1,0 +1,275 @@
+[
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/copyright.txt",
+  "file": "copyright.txt",
+  "bytes": 540,
+  "sha256": "f20723519a580fb35b3499870f0b1baea54f483195105416e547f0014f1610d2",
+  "retrieved_at": "2026-11-17T16:52:11+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/CHE/emi_nc/v8.1_FT2022_AP_NOx_2022_CHE_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_CHE_emi_nc.zip",
+  "bytes": 135740,
+  "sha256": "eb9cd08fda43b856e165c1d71268768c9e3185be61c782239f3661d2ca601477",
+  "retrieved_at": "2026-11-17T16:52:07+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/ENE/emi_nc/v8.1_FT2022_AP_NOx_2022_ENE_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_ENE_emi_nc.zip",
+  "bytes": 121060,
+  "sha256": "ce58db531e37f645b9866bccd6ed0e535680a9967fc07eb33a825607db2427b8",
+  "retrieved_at": "2026-11-17T16:52:04+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/IND/emi_nc/v8.1_FT2022_AP_NOx_2022_IND_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_IND_emi_nc.zip",
+  "bytes": 1236339,
+  "sha256": "3f22ac59d6d202538f67e0663563912d256d3d75682604e7ca08a21c10172dec",
+  "retrieved_at": "2026-11-17T16:52:05+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/PRO_FFF/emi_nc/v8.1_FT2022_AP_NOx_2022_PRO_FFF_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_PRO_FFF_emi_nc.zip",
+  "bytes": 74455,
+  "sha256": "8a4de77923823d1634ba3c879dd8654f3e0e2426964d372a508e4800addfea5c",
+  "retrieved_at": "2026-11-17T16:52:07+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/RCO/emi_nc/v8.1_FT2022_AP_NOx_2022_RCO_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_RCO_emi_nc.zip",
+  "bytes": 3603122,
+  "sha256": "8983639ede5caa9a87cf1473c59958979f0a57e124d796757706a8ded85b3046",
+  "retrieved_at": "2026-11-17T16:52:06+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/REF_TRF/emi_nc/v8.1_FT2022_AP_NOx_2022_REF_TRF_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_REF_TRF_emi_nc.zip",
+  "bytes": 1251901,
+  "sha256": "cdf4d9197492183a8d0d5c78fcb118d62c73aeecd804be31903cb6b97ec431a1",
+  "retrieved_at": "2026-11-17T16:52:05+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/TNR_Ship/emi_nc/v8.1_FT2022_AP_NOx_2022_TNR_Ship_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_TNR_Ship_emi_nc.zip",
+  "bytes": 11462014,
+  "sha256": "e5f21f1b87d2e6117f74ad69207d332beb198e717d0b8dc17b549e99215b9ad2",
+  "retrieved_at": "2026-11-17T16:52:06+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/TOTALS/emi_nc/v8.1_FT2022_AP_NOx_2022_TOTALS_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_TOTALS_emi_nc.zip",
+  "bytes": 16148731,
+  "sha256": "3931fc9a339cd1c0c26db79553744e4c774fc1490652543627c4bf26b0e23108",
+  "retrieved_at": "2026-11-17T16:52:04+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/NOx/TRO/emi_nc/v8.1_FT2022_AP_NOx_2022_TRO_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_NOx_2022_TRO_emi_nc.zip",
+  "bytes": 1931809,
+  "sha256": "a4edcdf92184f936b161f0d795d6c3ade5ad7cf6731be658335ace1a3972978e",
+  "retrieved_at": "2026-11-17T16:52:05+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/CHE/emi_nc/v8.1_FT2022_AP_PM2.5_2022_CHE_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_CHE_emi_nc.zip",
+  "bytes": 1103684,
+  "sha256": "53db184bd291328ca4cb027164053e52d63fb1fb47f4945dd185a3804a587812",
+  "retrieved_at": "2026-11-17T16:52:11+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/ENE/emi_nc/v8.1_FT2022_AP_PM2.5_2022_ENE_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_ENE_emi_nc.zip",
+  "bytes": 122117,
+  "sha256": "bcc6075e79ac245aeffdd255a7e447c2ea8e9523e3a5315fee2c6c1b2548d5b5",
+  "retrieved_at": "2026-11-17T16:52:08+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/IND/emi_nc/v8.1_FT2022_AP_PM2.5_2022_IND_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_IND_emi_nc.zip",
+  "bytes": 1236429,
+  "sha256": "ad3da9fd74c0db2e290aab96fa47be23cf3261f7577cacb224b24ac37c527fd9",
+  "retrieved_at": "2026-11-17T16:52:09+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/PRO_FFF/emi_nc/v8.1_FT2022_AP_PM2.5_2022_PRO_FFF_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_PRO_FFF_emi_nc.zip",
+  "bytes": 115297,
+  "sha256": "64dda85ad3a8483ec0a17e34565f20100d2dd7c3c3521a9befa27dded30efecf",
+  "retrieved_at": "2026-11-17T16:52:11+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/RCO/emi_nc/v8.1_FT2022_AP_PM2.5_2022_RCO_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_RCO_emi_nc.zip",
+  "bytes": 3616192,
+  "sha256": "eac0ef46d04fb74f7a3259d5d3a3bd6434ec42d686146bc9d392b345ee470260",
+  "retrieved_at": "2026-11-17T16:52:11+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/REF_TRF/emi_nc/v8.1_FT2022_AP_PM2.5_2022_REF_TRF_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_REF_TRF_emi_nc.zip",
+  "bytes": 1251187,
+  "sha256": "5e6bd974a14d0fbd971a121170100fe9e5dd7d1a8d550ec973514c09f85b25cf",
+  "retrieved_at": "2026-11-17T16:52:09+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/TNR_Ship/emi_nc/v8.1_FT2022_AP_PM2.5_2022_TNR_Ship_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_TNR_Ship_emi_nc.zip",
+  "bytes": 11472700,
+  "sha256": "78ec3b5e0f86f7e3e292fab0dde86bd5b8fe0fec893a7e39c262049a071c4da6",
+  "retrieved_at": "2026-11-17T16:52:10+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/TOTALS/emi_nc/v8.1_FT2022_AP_PM2.5_2022_TOTALS_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_TOTALS_emi_nc.zip",
+  "bytes": 16330547,
+  "sha256": "3aa93852156150512c62c58938dee92aa827527293de5cb403796a4a2d1a5ebc",
+  "retrieved_at": "2026-11-17T16:52:08+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/PM2.5/TRO/emi_nc/v8.1_FT2022_AP_PM2.5_2022_TRO_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_PM2.5_2022_TRO_emi_nc.zip",
+  "bytes": 1928483,
+  "sha256": "a59b19f1669eff0d6c9a30238b00e5f07a7e7d54a32ac574017d8dd15f2a2ebc",
+  "retrieved_at": "2026-11-17T16:52:09+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/TNR_Ship/emi_nc/v8.1_FT2022_AP_SO2_2019_TNR_Ship_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2019_TNR_Ship_emi_nc.zip",
+  "bytes": 11504139,
+  "sha256": "003c62f65f574fd68c042f9029ea440ae45ffef0a6f5395e29ef29406635ba23",
+  "retrieved_at": "2026-11-17T17:53:04+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/TOTALS/emi_nc/v8.1_FT2022_AP_SO2_2019_TOTALS_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2019_TOTALS_emi_nc.zip",
+  "bytes": 15886397,
+  "sha256": "77db865d6751726b4facd8d42031ab9bf9edf6e85a254d47993c0557e5028929",
+  "retrieved_at": "2026-11-17T17:53:02+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/CHE/emi_nc/v8.1_FT2022_AP_SO2_2022_CHE_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_CHE_emi_nc.zip",
+  "bytes": 1087108,
+  "sha256": "af91f2804fe884e880b373293115dbfd11411e115f80921ba079bc0887320a86",
+  "retrieved_at": "2026-11-17T16:52:03+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/ENE/emi_nc/v8.1_FT2022_AP_SO2_2022_ENE_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_ENE_emi_nc.zip",
+  "bytes": 122010,
+  "sha256": "b2b7f2fdc6e2ee5da6e55e88a4fb178e001e67b83f23637630bc391f36a79fdb",
+  "retrieved_at": "2026-11-17T16:52:01+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/IND/emi_nc/v8.1_FT2022_AP_SO2_2022_IND_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_IND_emi_nc.zip",
+  "bytes": 1237036,
+  "sha256": "e7e0486f9578cff75b29ce87fd5a5f182044123b8ac8b654f5b80f4777f7c8a1",
+  "retrieved_at": "2026-11-17T16:52:01+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/PRO_FFF/emi_nc/v8.1_FT2022_AP_SO2_2022_PRO_FFF_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_PRO_FFF_emi_nc.zip",
+  "bytes": 74227,
+  "sha256": "63a0da5204e9524d1811f9f06c5f3b39e0c053a337154d02cfa01a924e67b872",
+  "retrieved_at": "2026-11-17T16:52:03+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/RCO/emi_nc/v8.1_FT2022_AP_SO2_2022_RCO_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_RCO_emi_nc.zip",
+  "bytes": 3601822,
+  "sha256": "554377bdf1ef1ac1ab69a7312f0aa223512806d1a0b2e1bd4aecc5eb17c2f7a8",
+  "retrieved_at": "2026-11-17T16:52:02+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/REF_TRF/emi_nc/v8.1_FT2022_AP_SO2_2022_REF_TRF_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_REF_TRF_emi_nc.zip",
+  "bytes": 1162605,
+  "sha256": "927aceabca3569a9cedd3bfe2abee9cc3fd746242bb830cecf5bbb2a0d30d79c",
+  "retrieved_at": "2026-11-17T16:52:01+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/TNR_Ship/emi_nc/v8.1_FT2022_AP_SO2_2022_TNR_Ship_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_TNR_Ship_emi_nc.zip",
+  "bytes": 11497274,
+  "sha256": "bd51ede02d5a2f3c490d44cfc6cdbc0807433322423bf51bd3f0c5382b649d04",
+  "retrieved_at": "2026-11-17T16:52:02+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/TOTALS/emi_nc/v8.1_FT2022_AP_SO2_2022_TOTALS_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_TOTALS_emi_nc.zip",
+  "bytes": 15896301,
+  "sha256": "5aa8a4901d2209c861f1ffbe4807d327a70ccefbc8b20929d641c5410456c91a",
+  "retrieved_at": "2026-11-17T16:52:00+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/SO2/TRO/emi_nc/v8.1_FT2022_AP_SO2_2022_TRO_emi_nc.zip",
+  "file": "grids/v8.1_FT2022_AP_SO2_2022_TRO_emi_nc.zip",
+  "bytes": 1932894,
+  "sha256": "56161ea2af0f493a30713d8c7708ccde6a17d841d1a2e8604154547bcdb65304",
+  "retrieved_at": "2026-11-17T16:52:01+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_BC_1970_2022.zip",
+  "file": "tables/EDGAR_BC_1970_2022.zip",
+  "bytes": 4716036,
+  "sha256": "ba566276d533c1738a80f2d32720f6ea270392198c9be0d95e5b3e97d4c80a90",
+  "retrieved_at": "2026-11-17T16:51:55+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_CO_1970_2022.zip",
+  "file": "tables/EDGAR_CO_1970_2022.zip",
+  "bytes": 4182041,
+  "sha256": "fc4a36c0fdf54304c1be9815f9452a51980cdce8bcd4a7702349b0acb633ef83",
+  "retrieved_at": "2026-11-17T16:51:55+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_NH3_1970_2022.zip",
+  "file": "tables/EDGAR_NH3_1970_2022.zip",
+  "bytes": 4996366,
+  "sha256": "b908a8425bbf8c2fdb9f7b4d600a301315e152fa60f6111e6c2e9fcc599409e8",
+  "retrieved_at": "2026-11-17T16:51:56+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_NMVOC_1970_2022.zip",
+  "file": "tables/EDGAR_NMVOC_1970_2022.zip",
+  "bytes": 6604403,
+  "sha256": "e25ceb744534609bc88f98d26bb1fd611cb3763e1e803a8287421a2b3ebffe5a",
+  "retrieved_at": "2026-11-17T16:51:57+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_NOx_1970_2022.zip",
+  "file": "tables/EDGAR_NOx_1970_2022.zip",
+  "bytes": 4727666,
+  "sha256": "a1c99caeb3d7323df1b78b106226b8b5814146da85cc31ec9c996369103b9864",
+  "retrieved_at": "2026-11-17T16:51:57+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_OC_1970_2022.zip",
+  "file": "tables/EDGAR_OC_1970_2022.zip",
+  "bytes": 3867249,
+  "sha256": "1eab0929c4a043817cd1b2690db5dab982ad79b70bcedc529fc55e7a522a5b29",
+  "retrieved_at": "2026-11-17T16:51:58+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_PM10_1970_2022.zip",
+  "file": "tables/EDGAR_PM10_1970_2022.zip",
+  "bytes": 6044375,
+  "sha256": "3f1d84a1489d312a3012cfa18a46ce23da6c58142f4d3196359ffd12752d7e5d",
+  "retrieved_at": "2026-11-17T16:51:58+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_PM25_1970_2022.zip",
+  "file": "tables/EDGAR_PM25_1970_2022.zip",
+  "bytes": 5979136,
+  "sha256": "4af5b9c3fcac47d0b507f5b2d8cc55eb4bb851e31fb814ed45b8a50adda6c5a3",
+  "retrieved_at": "2026-11-17T16:51:59+00:00"
+ },
+ {
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/v81_FT2022_AP_new/EDGAR_SO2_1970_2022_v2.zip",
+  "file": "tables/EDGAR_SO2_1970_2022_v2.zip",
+  "bytes": 4568138,
+  "sha256": "0c1de211e70e22c2dfe4a53b80719401f66dc44a9a3295e76cea7312fa5eac10",
+  "retrieved_at": "2026-11-17T16:51:59+00:00"
+ }
+]

@@ -1,0 +1,207 @@
+{
+ "flags": 77158,
+ "by": [
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "NEA band rule (>55 in 3+ regions)",
+   "code": "EPISODE_ALARM",
+   "n": 1062
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "robust CUSUM",
+   "code": "EPISODE_ALARM",
+   "n": 564
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "rule",
+   "code": "FLAT",
+   "n": 13
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "rule",
+   "code": "RATE",
+   "n": 97
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "rule",
+   "code": "REGION_COPY",
+   "n": 626
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "rule",
+   "code": "REGION_DEV",
+   "n": 137
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "rule",
+   "code": "TS_DUPLICATE",
+   "n": 6
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "rule",
+   "code": "TS_REPAIRED",
+   "n": 4
+  },
+  {
+   "dataset": "archive_pm25",
+   "stage": "archive",
+   "method": "rule",
+   "code": "TS_UNPARSEABLE",
+   "n": 1
+  },
+  {
+   "dataset": "archive_psi",
+   "stage": "archive",
+   "method": "rule",
+   "code": "TS_DUPLICATE",
+   "n": 6
+  },
+  {
+   "dataset": "archive_psi",
+   "stage": "archive",
+   "method": "rule",
+   "code": "TS_REPAIRED",
+   "n": 4
+  },
+  {
+   "dataset": "archive_psi",
+   "stage": "archive",
+   "method": "rule",
+   "code": "TS_UNPARSEABLE",
+   "n": 1
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "gradient boosting (supervised)",
+   "code": "DETECTOR",
+   "n": 3450
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "isolation forest",
+   "code": "DETECTOR",
+   "n": 1071
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "robust z + CUSUM",
+   "code": "DETECTOR",
+   "n": 908
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule",
+   "code": "FEED_LATE",
+   "n": 404
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule",
+   "code": "FEED_STALE",
+   "n": 72
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule",
+   "code": "FLAT",
+   "n": 129
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule",
+   "code": "MISSING",
+   "n": 17499
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule",
+   "code": "RATE",
+   "n": 22
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule",
+   "code": "REGION_COPY",
+   "n": 562
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule",
+   "code": "REGION_DEV",
+   "n": 138
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule + robust (union)",
+   "code": "DETECTOR",
+   "n": 1679
+  },
+  {
+   "dataset": "feed_pm25",
+   "stage": "feed",
+   "method": "rule baseline",
+   "code": "DETECTOR",
+   "n": 843
+  },
+  {
+   "dataset": "feed_psi",
+   "stage": "feed",
+   "method": "rule",
+   "code": "AVG24",
+   "n": 162
+  },
+  {
+   "dataset": "feed_psi",
+   "stage": "feed",
+   "method": "rule",
+   "code": "PRECISION",
+   "n": 1
+  },
+  {
+   "dataset": "feed_psi",
+   "stage": "feed",
+   "method": "rule",
+   "code": "PSI_MAX",
+   "n": 8658
+  },
+  {
+   "dataset": "feed_psi",
+   "stage": "feed",
+   "method": "rule",
+   "code": "SUBINDEX",
+   "n": 39039
+  }
+ ],
+ "actions": {
+  "review": 59173,
+  "recorded": 17903,
+  "excluded": 74,
+  "repaired": 8
+ }
+}

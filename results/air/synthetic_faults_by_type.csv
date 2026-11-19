@@ -1,0 +1,31 @@
+method,type,n,detected,median_delay,recall
+rule baseline,copy,40,39,23.0,0.975
+rule baseline,drift,40,37,82.0,0.925
+rule baseline,offset,40,22,10.5,0.55
+rule baseline,spike,40,40,0.0,1.0
+rule baseline,stuck,40,40,6.0,1.0
+rule baseline,zero,40,25,7.0,0.625
+robust z + CUSUM,copy,40,5,5.0,0.125
+robust z + CUSUM,drift,40,40,43.0,1.0
+robust z + CUSUM,offset,40,39,2.0,0.975
+robust z + CUSUM,spike,40,39,0.0,0.975
+robust z + CUSUM,stuck,40,1,4.0,0.025
+robust z + CUSUM,zero,40,40,0.0,1.0
+rule + robust (union),copy,40,40,23.0,1.0
+rule + robust (union),drift,40,40,42.0,1.0
+rule + robust (union),offset,40,39,2.0,0.975
+rule + robust (union),spike,40,40,0.0,1.0
+rule + robust (union),stuck,40,40,6.0,1.0
+rule + robust (union),zero,40,40,0.0,1.0
+isolation forest,copy,40,32,18.0,0.8
+isolation forest,drift,40,1,25.0,0.025
+isolation forest,offset,40,23,0.0,0.575
+isolation forest,spike,40,40,0.0,1.0
+isolation forest,stuck,40,39,5.0,0.975
+isolation forest,zero,40,40,0.0,1.0
+gradient boosting (supervised),copy,40,7,20.0,0.175
+gradient boosting (supervised),drift,40,40,60.5,1.0
+gradient boosting (supervised),offset,40,37,0.0,0.925
+gradient boosting (supervised),spike,40,40,0.0,1.0
+gradient boosting (supervised),stuck,40,1,3.0,0.025
+gradient boosting (supervised),zero,40,40,0.0,1.0

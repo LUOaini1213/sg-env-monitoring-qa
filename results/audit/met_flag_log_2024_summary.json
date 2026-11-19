@@ -1,0 +1,22 @@
+{
+ "flags": 11600,
+ "by": [
+  {
+   "dataset": "met_air-temperature",
+   "stage": "met",
+   "method": "rule",
+   "code": "REGION_DEV",
+   "n": 3240
+  },
+  {
+   "dataset": "met_relative-humidity",
+   "stage": "met",
+   "method": "rule",
+   "code": "FLAT",
+   "n": 8360
+  }
+ ],
+ "actions": {
+  "review": 11600
+ }
+}

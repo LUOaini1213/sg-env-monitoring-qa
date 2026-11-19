@@ -1,0 +1,23 @@
+[
+ {
+  "url": "https://zenodo.org/api/records/3884398/files/1_gecco2018_water_quality.csv/content",
+  "file": "1_gecco2018_water_quality.csv",
+  "bytes": 10784171,
+  "sha256": "c41221f3045696b75b79374f4c41c63f6c988e1df03b1dedcdbf910d44ea71cd",
+  "retrieved_at": "2026-11-17T16:51:46+00:00"
+ },
+ {
+  "url": "https://zenodo.org/api/records/3884398/files/2_CallForParticipation_GECCO_Industrial_Challenge_2018.pdf/content",
+  "file": "2_CallForParticipation_GECCO_Industrial_Challenge_2018.pdf",
+  "bytes": 190529,
+  "sha256": "a92112ccbf3c513606a2559b0d4b519e2931564bdfbae0326cca7380246bcccc",
+  "retrieved_at": "2026-11-17T16:51:49+00:00"
+ },
+ {
+  "url": "https://zenodo.org/api/records/3884398/files/3_Rules_GECCO_Industrial_Challenge_2018.pdf/content",
+  "file": "3_Rules_GECCO_Industrial_Challenge_2018.pdf",
+  "bytes": 984955,
+  "sha256": "9a2143e70f52cd4fd25d6d062bb8b7d4e656349f7121e90aa0800e86822ccff8",
+  "retrieved_at": "2026-11-17T16:51:48+00:00"
+ }
+]
