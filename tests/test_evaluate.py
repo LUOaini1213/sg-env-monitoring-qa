@@ -21,6 +21,17 @@ def test_confusion_by_hand():
     assert c["f1"] == pytest.approx(0.4)
 
 
+def test_f1_gain_interval():
+    truth = [1, 0, 1, 0]
+    # one block: every resample is the full sample. F1 of pred = 2*2/(4+0) = 1, F1 of base = 2*1/(2+1) = 2/3
+    g = E.f1_gain_interval([1, 0, 1, 0], [1, 0, 0, 0], truth, ["a"] * 4)
+    assert g["blocks"] == 1
+    assert g["f1_gain"] == g["ci_low"] == g["ci_high"] == pytest.approx(1 / 3)
+    # pred is right in block a only, base in block b only: gain 0, and resamples aa and bb give +1 and -1
+    g = E.f1_gain_interval([1, 0, 0, 1], [0, 1, 1, 0], truth, ["a", "a", "b", "b"])
+    assert g["f1_gain"] == 0 and g["ci_low"] == -1 and g["ci_high"] == 1
+
+
 def test_runs():
     s = pd.Series([False, True, True, False, True], index=pd.date_range("2020-01-01", periods=5, freq="h"))
     r = E.runs(s)

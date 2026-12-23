@@ -2,7 +2,7 @@
 
 Quality assurance of Singapore's public air-quality and weather data, a structured emissions inventory, Gaussian plume screening for a hypothetical stack, and event detection on a public drinking-water data set.
 
-> **Read this first.** This is a personal portfolio project on public data, built with AI assistance: an AI assistant drafted much of the code and text, and the author checked it through the tests, the verification against published examples and the mutation testing described below. It is not affiliated with, endorsed by or based on the methods or data of NEA, PUB or any other agency, and it is not an official analysis. The haze-episode labels were made by the author from public records. The dispersion part is a screening calculation for a hypothetical source that does not exist; it is not AERMOD and not a compliance assessment. Every number in this README is written by `scripts/render_readme.py` from the files in [`results/`](results/); a test fails if any number here cannot be found there.
+> **Read this first.** This is a personal portfolio project on public data, built with AI assistance: an AI assistant drafted much of the code and text, and the author checked it through the tests, the verification against published examples and the mutation testing described below. It uses data that NEA and other agencies publish, but it is not affiliated with or endorsed by NEA, PUB or any other agency, and it is not an official analysis. The haze-episode labels were made by the author from public records. The dispersion part is a screening calculation for a hypothetical source that does not exist; it is not AERMOD and not a compliance assessment. Every number in this README is written by `scripts/render_readme.py` from the files in [`results/`](results/); a test fails if any number here cannot be found there.
 
 <!-- README.md is generated from docs/README.template.md. Do not edit README.md by hand. -->
 
@@ -18,12 +18,12 @@ Quality assurance of Singapore's public air-quality and weather data, a structur
 
 - **The official archive has repairable timestamp errors.** {{ts_unparseable}} unparseable timestamp and {{ts_duplicate_rows}} rows sharing duplicated timestamps (among them a 12-hour clock slip and a date that did not roll over at midnight); all {{ts_repaired}} misplaced rows were repaired from their neighbours, and the real-time feed confirms {{ts_confirmed}} of the repairs (it has no reading for the other {{ts_feed_missing}}).
 - **The real-time feed is revised later.** Of {{comparable_cells}} region-hours in both channels, {{identical_share}} are identical; {{revised_10}} readings were later changed by at least {{revision_threshold}} ug/m3, the largest from {{largest_revision_feed}} to {{largest_revision_archive}} ug/m3 ({{largest_revision_region}}, {{largest_revision_at}}). The feed also misses {{feed_missing_share}} of hours.
-- **Most revisions cannot be predicted from the live data.** On the held-out years the best detector ({{fd_best_method}}) reaches F1 {{fd_best_f1}} against the revisions, versus {{fd_rule_f1}} for the rule baseline. Detectors tuned on the training years lost most of their skill (robust z: {{fd_robust_train_f1}} in training, {{fd_robust_test_f1}} held out). On injected synthetic faults the methods work and complement each other: rule flags plus the robust detector catch at least {{syn_union_min_recall}} of every fault type.
-- **Haze episodes are caught early by a simple band rule.** NEA's own 1-hour PM2.5 band (Band II, in at least three regions) caught {{ep_rule_test_detected}} of {{ep_rule_test_events}} held-out episodes, with a median delay of {{ep_rule_test_delay}} h against the documented start (negative = earlier) and {{ep_rule_test_fa}} false alarms per year; the tuned CUSUM caught {{ep_cusum_test_detected}}.
+- **Most revisions cannot be predicted from the live data.** On the held-out years no detector is reliably better than the rule baseline (F1 {{fd_rule_f1}}): the highest, the {{fd_best_method}}, reaches {{fd_best_f1}}, a gain of {{fd_best_gain}} with a {{ci_level}} interval of {{fd_best_gain_lo}} to {{fd_best_gain_hi}}. The robust detector lost most of its skill outside the training years (F1 {{fd_robust_train_f1}} in training, {{fd_robust_test_f1}} held out). On injected synthetic faults the methods work and complement each other: rule flags plus the robust detector catch at least {{syn_union_min_recall}} of every fault type.
+- **A simple band rule catches every labelled haze episode.** NEA's own 1-hour PM2.5 band (Band II, in at least three regions; nothing tuned) caught {{ep_rule_all_detected}} of {{n_events}}, first alarm between {{ep_rule_all_min}} and {{ep_rule_all_max}} h from the documented start (negative = earlier). Alarms outside the labelled episodes ran at {{ep_rule_train_fa}} per year in the training years and {{ep_rule_test_fa}} in the held-out years. The tuned CUSUM caught {{ep_cusum_test_detected}} of the {{ep_rule_test_events}} held-out episodes.
 - **The archive reproduces NEA's published annual means** within {{annual_max_abs}} ug/m3 in each of {{annual_years}} full years ({{annual_first}} to {{annual_last}}).
-- **The plume code reproduces the published examples.** {{ver_passed}} of {{ver_checks}} checks against SCREEN3's printed output and Turner's workbook pass; SCREEN3's printed values are matched within {{ver_screen3_max}}.
-- **Water quality.** On the held-out part of GECCO 2018 the {{w_best_method}} has the best official F1 ({{w_best_f1}}) and catches {{w_best_events}} events, but raises {{w_best_fa}} false alarm episodes per day against {{w_rule_fa}} for the rule baseline (F1 {{w_rule_f1}}).
-- **Inventory.** EDGAR puts Singapore's 2022 SO2 at {{inv_so2_2022}}; its 2007 total is {{inv_2007_ratio}} times the published national inventory, but its split between refineries and power stations differs a lot. In-domain shipping SO2 fell by {{inv_ship_change}} between the 2019 and 2022 grids.
+- **The plume code reproduces the published examples.** {{ver_passed}} of {{ver_checks}} checks pass: {{ver_screen3}} against SCREEN3's printed output, {{ver_turner}} against Turner's workbook and one against NEA's PSI example; SCREEN3's printed values are matched within {{ver_screen3_max}}.
+- **Water quality.** On the held-out part of GECCO 2018 the rule baseline scores an official F1 of {{w_rule_f1}} and catches {{w_rule_events}} events with {{w_rule_fa}} false alarm episodes per day. The isolation forest is not reliably better: over {{w_seeds}} random seeds its F1 runs from {{w_seed_f1_min}} to {{w_seed_f1_max}} (median {{w_seed_f1_median}}).
+- **Inventory.** EDGAR puts Singapore's 2022 SO2 at {{inv_so2_2022}}; for 2007, its land-based sources add up to {{inv_2007_land_ratio}} times those of the published national inventory, and the split between refineries and power stations differs a lot. In-domain shipping SO2 fell by {{inv_ship_change}} between the 2019 and 2022 grids.
 - **Dispersion.** For the hypothetical {{d_q}} g/s NOx stack, the highest 1-hour concentration on land in a year of hourly weather is {{d_max1h}} ug/m3 ({{d_share_1h}} of the 1-hour NO2 target if all NOx were NO2), close to the SCREEN-style worst case of {{d_screen}} ug/m3.
 
 ## Air monitoring data QA
@@ -64,6 +64,7 @@ Everything from {{split_date}} on is held out and was scored once; the years bef
 
 What the numbers say:
 
+- No method is shown to beat the rule baseline. A paired bootstrap over the {{fd_blocks}} held-out months gives a {{ci_level}} interval that includes zero for every method's F1 gain over the rule baseline ([`results/air/f1_gain_over_rule.csv`](results/air/f1_gain_over_rule.csv)). The table shows the isolation forest with random seed zero; over {{fd_seeds}} seeds its F1 runs from {{fd_seed_f1_min}} to {{fd_seed_f1_max}} ([`results/air/iforest_seeds.csv`](results/air/iforest_seeds.csv)).
 - All methods are weak here. A revision is visible in real time only when the value is odd compared with the other regions or its own recent past; most revisions are small corrections of ordinary-looking values.
 - The supervised model overfits: on the held-out years it raises {{fd_gbm_flags_test}} flags per thousand readings (against {{fd_gbm_flags_train}} in training) at {{fd_gbm_test_precision}} precision.
 - The result depends on the label threshold, so all three are reported:
@@ -86,7 +87,7 @@ Episodes were labelled by the author from NEA haze advisories and news reports (
 
 {{table:episode_events}}
 
-In the held-out years the band rule finds every episode, and earlier. The CUSUM raises fewer false alarms ({{ep_cusum_test_fa}} against {{ep_rule_test_fa}} per year) but misses slow-onset haze: when PM2.5 has been creeping up for weeks, its trailing baseline rises with it.
+The band rule finds every episode, and earlier than the CUSUM. The CUSUM raises fewer false alarms ({{ep_cusum_test_fa}} against {{ep_rule_test_fa}} per year held out, {{ep_cusum_train_fa}} against {{ep_rule_train_fa}} in training) but misses slow-onset haze: when PM2.5 has been creeping up for weeks, its trailing baseline rises with it.
 
 ![September 2019 haze](results/figures/air_haze_2019.png)
 
@@ -122,7 +123,7 @@ Detectors were tuned on the development period ({{w_events_dev}} events, before 
 
 {{table:water}}
 
-The isolation forest is the only method that finds every held-out event, at the cost of many more false alarms; the robust z-score overfits the development events (F1 {{w_rob_dev_f1}} there, {{w_rob_test_f1}} held out).
+The table shows the isolation forest with random seed zero, and its result depends on the seed. Of {{w_seeds}} seeds, {{w_seeds_all}} catch every held-out event at {{w_seeds_all_fa_min}} to {{w_seeds_all_fa_max}} false alarm episodes per day; the other {{w_seeds_rest}} catch {{w_seeds_rest_ev_min}} or {{w_seeds_rest_ev_max}} events and score F1 {{w_seeds_rest_f1_min}} to {{w_seeds_rest_f1_max}}, below the rule baseline ([`results/water/iforest_seeds.csv`](results/water/iforest_seeds.csv)). The development F1 does not tell the two groups apart ({{w_seed_dev_min}} to {{w_seed_dev_max}} for all seeds), so the forest cannot be called better than the rules; even for seed zero the {{ci_level}} interval of the F1 gain is {{w_gain_lo}} to {{w_gain_hi}}. The robust z-score overfits the development events (F1 {{w_rob_dev_f1}} there, {{w_rob_test_f1}} held out).
 
 ![Water events](results/figures/water_events_example.png)
 
@@ -200,7 +201,8 @@ Python 3.11. From the repository root:
 
 ```bash
 python -m venv .venv                      # or: uv venv --python 3.11 .venv
-.venv/Scripts/python -m pip install -r requirements.txt   # Linux/macOS: .venv/bin/python
+source .venv/Scripts/activate             # Git Bash; PowerShell: .venv\Scripts\Activate.ps1; Linux/macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
 python scripts/fetch_data.py all          # downloads into ~/.cache/sg-env-monitoring-qa (set SGENV_CACHE to move it)
 python run_all.py                         # every pipeline, then README.md
 python -m pytest                          # offline tests on committed fixtures and results
@@ -226,4 +228,4 @@ tests/          pytest suite; fixtures/ holds small inputs for offline runs
 
 ## Data sources and licences
 
-Code: MIT licence, see [LICENSE](LICENSE). Data: NEA and URA data via data.gov.sg under the Singapore Open Data Licence; EDGAR (EU JRC) and GECCO 2018 (Zenodo) under CC BY 4.0; NOAA ISD and US EPA documents are US government works (ISD carries a WMO note restricting commercial use of non-US data). Full list with links, versions and access dates: [docs/sources.md](docs/sources.md).
+Code: MIT licence, see [LICENSE](LICENSE). Data: NEA and URA data via data.gov.sg under the Singapore Open Data Licence; EDGAR (EU JRC) and GECCO 2018 (Zenodo) under CC BY 4.0; NOAA ISD and US EPA documents are US government works (but NOAA's ISD readme says that non-US data, which includes Changi Airport, cannot be redistributed, so only stability classes and summary statistics made from it are kept here). Full list with links, versions and access dates: [docs/sources.md](docs/sources.md).

@@ -1,5 +1,7 @@
 """Consistency checks on the committed results (golden: skipped by the mutation runs)."""
 import json
+import subprocess
+import sys
 
 import pandas as pd
 import pytest
@@ -52,6 +54,35 @@ def test_dispersion_outputs():
     assert s["source_on_land"] is True
     # the screening worst case and the hourly maximum should be of the same size
     assert 0.5 < s["max_1h_land"] / s["screen_worst_case_1h"] < 2
+
+
+def test_seed_zero_is_the_reported_forest():
+    for folder, table in (("air", "fault_detection_revisions.csv"), ("water", "event_detection.csv")):
+        t = pd.read_csv(R / folder / table)
+        t = t[t["period"].str.startswith("test")].set_index("method")
+        s = pd.read_csv(R / folder / "iforest_seeds.csv").set_index("seed")
+        assert len(s) == 10 and s.loc[0, "f1_test"] == pytest.approx(t.loc["isolation forest", "f1"])
+        g = pd.read_csv(R / folder / "f1_gain_over_rule.csv").set_index("method")
+        base = t["f1"][t.index.str.startswith("rule baseline")].iloc[0]
+        for name, r in g.iterrows():
+            assert r["f1_gain"] == pytest.approx(t.loc[name, "f1"] - base)
+        # the README says that no gain over the rules is larger than chance
+        assert (g["ci_low"] < 0).all() and (g["ci_high"] > 0).all()
+
+
+def test_no_hourly_airport_observations_are_committed():
+    # NOAA's ISD readme: non-US data cannot be redistributed
+    files = sorted((config.DATA / "derived").glob("met_hourly_*.csv"))
+    assert len(files) == 2
+    for f in files:
+        cols = pd.read_csv(f, nrows=1).columns
+        assert "stability" in cols and not [c for c in cols if "cover" in c or "ceiling_ft" in c]
+
+
+def test_reported_test_count_is_current():
+    out = subprocess.run([sys.executable, "-m", "pytest", "--collect-only", "-q", str(config.ROOT / "tests")],
+                         cwd=config.ROOT, capture_output=True, text=True).stdout
+    assert json.loads((R / "test_summary.json").read_text())["tests"] == sum("::" in x for x in out.splitlines())
 
 
 def test_mutation_report():

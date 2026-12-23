@@ -55,7 +55,9 @@ pages of 25 readings, so v1 is used. NOAA no longer serves the 2026 ISD file at 
 8. **Validation.** Calendar-year means of the five regions against NEA's published annual means.
 
 Evaluation: cell-level precision, recall and F1; runs of consecutive labelled cells give detection
-counts and delays (hours from the start of the run to the first flag).
+counts and delays (hours from the start of the run to the first flag). Two checks on the ranking, for
+air and water: a paired bootstrap of the F1 gain over the rule baseline that resamples whole months (air)
+or days (water), and the isolation forest repeated with ten random seeds.
 
 ## 3. Meteorology (`met.py`, `isd.py`, `solar.py`, `stability.py`, `scripts/run_met.py`)
 

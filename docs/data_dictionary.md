@@ -100,11 +100,9 @@ from the repaired archive.
 | `wind_speed` | m/s | hourly mean of the 1-minute values (at least 45 of 60 present) |
 | `wind_dir` | degrees | unit-vector mean direction |
 | `temp_c` | degC | |
-| `cover_tenths` | tenths | Changi total cloud cover |
-| `ceiling_ft`, `ceiling_ft_isd_field` | ft | ceiling from cloud layers (used) and NCEI's ceiling field (sensitivity) |
 | `solar_altitude_deg` | degrees | at mid-hour |
 | `night` | boolean | Turner's night: one hour before sunset to one hour after sunrise |
-| `stability`, `stability_isd_ceiling` | 1-6 = A-F | Turner class with each ceiling |
+| `stability`, `stability_isd_ceiling` | 1-6 = A-F | Turner class with the ceiling from the Changi cloud layers (used) and from NCEI's ceiling field (sensitivity); the hourly cloud data themselves are not committed (NOAA terms, see [sources.md](sources.md)) |
 | `rain_mm` | mm | primary station |
 
 ### `data/inventory/singapore_inventory.csv`
@@ -131,6 +129,8 @@ from the repaired archive.
 | `results/air/timestamp_repairs.csv` | each repaired archive row and whether the feed confirms it |
 | `results/air/revisions_by_year.csv`, `largest_revisions.csv` | feed-vs-archive differences |
 | `results/air/fault_detection_revisions.csv` | per method and period: confusion counts, precision, recall, F1, revision runs caught, median delay, flag rate |
+| `results/air/f1_gain_over_rule.csv`, `results/water/f1_gain_over_rule.csv` | held-out F1 minus the rule baseline's, with a 95% paired block-bootstrap interval (blocks: months for air, days for water) |
+| `results/air/iforest_seeds.csv`, `results/water/iforest_seeds.csv` | isolation forest refitted, retuned and scored with ten random seeds |
 | `results/air/synthetic_faults_*.csv` | injected faults and detection by type |
 | `results/air/episode_*.csv`, `tuning_*.csv` | episode detection and tuning grids |
 | `results/air/psi_consistency.json` | PSI table checks and precision changes |

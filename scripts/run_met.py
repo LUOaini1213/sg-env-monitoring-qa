@@ -17,6 +17,7 @@ from envqa import audit, config, isd, met, solar, stability, util  # noqa: E402
 
 PRIMARY = "S117"          # Banyan Road, Jurong Island: the station nearest the hypothetical source
 CANDIDATES = ("S115", "S116", "S44")  # substitutes, ranked by hourly wind-speed correlation with S117
+ISD_COLUMNS = ["cover_tenths", "ceiling_ft", "ceiling_ft_isd_field"]
 CHANGI = "S24"            # Upper Changi Road North, compared with the Changi Airport METAR
 CHANGI_LATLON = (1.3678, 103.9826)
 SOURCE_LATLON = (1.2640, 103.6700)   # hypothetical source (see scripts/run_dispersion.py)
@@ -105,7 +106,9 @@ def main(year: int = config.DISPERSION_YEAR):
     sel["rain_mm"] = hourly["rainfall"].get(PRIMARY, pd.Series(np.nan, index=sel.index))
     sel.index.name = "hour_ending"
     usable = sel[["wind_speed", "wind_dir", "temp_c", "stability"]].notna().all(axis=1)
-    util.write_csv(sel.reset_index(), config.DATA / "derived" / f"met_hourly_{year}.csv", float_format="%.3f")
+    # NOAA's ISD readme says the non-US data may not be passed on, so the airport's hourly cloud cover
+    # and ceiling stay out of the committed table; only the stability classes made from them are kept
+    util.write_csv(sel.drop(columns=ISD_COLUMNS).reset_index(), config.DATA / "derived" / f"met_hourly_{year}.csv", float_format="%.3f")
 
     # ---- summaries
     letters = {i + 1: c for i, c in enumerate("ABCDEF")}

@@ -22,6 +22,28 @@ def confusion(pred, truth) -> dict:
     return {"tp": tp, "fp": fp, "fn": fn, "tn": tn, "precision": precision, "recall": recall, "f1": f1}
 
 
+def f1_gain_interval(pred, base, truth, blocks, n_boot: int = 2000, seed: int = 0,
+                     level: float = 0.95) -> dict:
+    """F1 of `pred` minus F1 of `base`, with an interval from a paired block bootstrap.
+
+    `blocks` labels each element (day or month); whole blocks are resampled, because neighbouring
+    readings and their labels are not independent."""
+    p, b, t = (np.asarray(x, dtype=bool).ravel() for x in (pred, base, truth))
+    code, _ = pd.factorize(np.asarray(blocks).ravel())
+    n = code.max() + 1
+
+    def counts(x):   # per block: 2 tp and 2 tp + fp + fn, so that F1 = sum of the first / sum of the second
+        tp = np.bincount(code, weights=x & t, minlength=n)
+        return 2 * tp, 2 * tp + np.bincount(code, weights=x ^ t, minlength=n)
+
+    (np_, dp), (nb, db) = counts(p), counts(b)
+    i = np.random.default_rng(seed).integers(0, n, (n_boot, n))
+    gain = np_[i].sum(1) / dp[i].sum(1) - nb[i].sum(1) / db[i].sum(1)
+    lo, hi = np.quantile(gain, [(1 - level) / 2, (1 + level) / 2])
+    return {"f1_gain": float(np_.sum() / dp.sum() - nb.sum() / db.sum()), "ci_low": float(lo), "ci_high": float(hi),
+            "level": level, "blocks": int(n)}
+
+
 def runs(mask: pd.Series) -> pd.DataFrame:
     """Consecutive True runs of a boolean series on a regular index: start, end (inclusive), length."""
     m = mask.fillna(False).astype(bool)

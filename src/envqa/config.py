@@ -23,8 +23,6 @@ API_START = "2016-02-01"   # the v1 real-time API returns nothing earlier
 API_END = "2026-09-30"
 
 # Detector development / evaluation split (calendar years).
-TRAIN_YEARS = (2014, 2015, 2016, 2017)   # model fitting and tuning
-TEST_YEARS = tuple(range(2018, 2027))    # held out: never used for fitting or tuning
 
 # Weather (1-minute station data) is pulled for these windows only (volume).
 MET_WINDOWS = (
