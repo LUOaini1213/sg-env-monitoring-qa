@@ -145,6 +145,20 @@ def main():
                               "threshold": np.nan, "detail": name}), method=name, stage="feed")
     fd = pd.DataFrame(res)
     util.write_csv(fd, OUT / "fault_detection_revisions.csv")
+    # is a gain over the rule baseline larger than chance? (paired bootstrap over held-out months)
+    ok = comparable[rows_test].to_numpy()
+    month = np.repeat(np.asarray(feed.index[rows_test].to_period("M").astype(str))[:, None], ok.shape[1], axis=1)[ok]
+    gains = [{"method": name, **evaluate.f1_gain_interval(m[rows_test].to_numpy()[ok], rule_m[rows_test].to_numpy()[ok],
+                                                         labels[rows_test].to_numpy()[ok], month)}
+             for name, m in methods.items() if name != "rule baseline"]
+    util.write_csv(pd.DataFrame(gains), OUT / "f1_gain_over_rule.csv")
+    # the forest is random: repeat fit, threshold choice and scoring for ten seeds (seed 0 is reported)
+    seeds = []
+    for seed in range(10):
+        m, par, _, _ = airqa.iforest_pipeline(feat, labels, comparable, rows_train, seed=seed)
+        c = airqa.evaluate_cells(m, labels, comparable, rows_test)
+        seeds.append({"seed": seed, "quantile": par["quantile"], "f1_test": c["f1"]})
+    util.write_csv(pd.DataFrame(seeds), OUT / "iforest_seeds.csv")
     # sensitivity of the headline test result to the revision threshold
     sens = []
     for thr in (5.0, 10.0, 20.0):

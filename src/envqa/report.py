@@ -122,6 +122,16 @@ def build() -> tuple[dict, dict]:
     v["fd_best_f1"] = f3(best["f1"])
     v["fd_best_precision"] = pct(best["precision"])
     v["fd_best_recall"] = pct(best["recall"])
+    gain = _c("air/f1_gain_over_rule.csv").set_index("method").loc[best["method"]]
+    v["fd_best_gain"] = f3(gain["f1_gain"])
+    v["fd_best_gain_lo"] = f3(gain["ci_low"])
+    v["fd_best_gain_hi"] = f3(gain["ci_high"])
+    v["fd_blocks"] = n0(gain["blocks"])
+    v["ci_level"] = pct(gain["level"], 0)
+    fs = _c("air/iforest_seeds.csv")
+    v["fd_seeds"] = n0(len(fs))
+    v["fd_seed_f1_min"] = f3(fs["f1_test"].min())
+    v["fd_seed_f1_max"] = f3(fs["f1_test"].max())
     rule = test[test["method"] == "rule baseline"].iloc[0]
     v["fd_rule_f1"] = f3(rule["f1"])
     rob_tr = fd[(fd["method"] == "robust z + CUSUM") & fd["period"].str.startswith("train")].iloc[0]
@@ -182,9 +192,13 @@ def build() -> tuple[dict, dict]:
                      "CUSUM delay (h)": f"{b['delay']:.0f}" if b["detected"] else "missed"})
     t["episode_events"] = md_table(pd.DataFrame(rows))
     tst = es[(es["period"] == "test") & es["method"].str.startswith("NEA")].iloc[0]
-    v["ep_rule_test_detected"] = n0(tst["detected"])
     v["ep_rule_test_events"] = n0(tst["events"])
-    v["ep_rule_test_delay"] = f"{tst['median_delay']:.0f}"
+    v["ep_rule_all_detected"] = n0(rule_ev["detected"].sum())
+    v["ep_rule_all_min"] = f"{rule_ev['delay'].min():.0f}"
+    v["ep_rule_all_max"] = f"{rule_ev['delay'].max():+.0f}"
+    fa_train = es[es["period"] == "train"].set_index("method")["false_alarms_per_year"]
+    v["ep_rule_train_fa"] = f2(fa_train[tst["method"]])
+    v["ep_cusum_train_fa"] = f2(fa_train["robust CUSUM"])
     v["ep_rule_test_fa"] = f2(tst["false_alarms_per_year"])
     cst = es[(es["period"] == "test") & (es["method"] == "robust CUSUM")].iloc[0]
     v["ep_cusum_test_detected"] = n0(cst["detected"])
@@ -246,11 +260,25 @@ def build() -> tuple[dict, dict]:
     wt["False alarm episodes per day"] = wt["false_episodes_per_day"].map(f2)
     t["water"] = md_table(wt[["method", "Precision", "Recall", "F1 (official metric)", "Events caught",
                               "Median delay (min)", "False alarm episodes per day"]].rename(columns={"method": "Method"}))
-    wb = wt.loc[wt["f1"].idxmax()]
-    v["w_best_method"] = wb["method"]
-    v["w_best_f1"] = f3(wb["f1"])
-    v["w_best_events"] = f"{int(wb['events_detected'])} of {int(wb['events'])}"
-    v["w_best_fa"] = f2(wb["false_episodes_per_day"])
+    ws = _c("water/iforest_seeds.csv")
+    v["w_seeds"] = n0(len(ws))
+    v["w_seed_f1_min"] = f3(ws["f1_test"].min())
+    v["w_seed_f1_max"] = f3(ws["f1_test"].max())
+    v["w_seed_f1_median"] = f3(ws["f1_test"].median())
+    v["w_seed_dev_min"] = f3(ws["f1_dev"].min())
+    v["w_seed_dev_max"] = f3(ws["f1_dev"].max())
+    every = ws["events_detected"] == ws["events"]
+    v["w_seeds_all"] = n0(every.sum())
+    v["w_seeds_all_fa_min"] = f2(ws.loc[every, "false_episodes_per_day"].min())
+    v["w_seeds_all_fa_max"] = f2(ws.loc[every, "false_episodes_per_day"].max())
+    v["w_seeds_rest"] = n0((~every).sum())
+    v["w_seeds_rest_ev_min"] = n0(ws.loc[~every, "events_detected"].min())
+    v["w_seeds_rest_ev_max"] = n0(ws.loc[~every, "events_detected"].max())
+    v["w_seeds_rest_f1_min"] = f3(ws.loc[~every, "f1_test"].min())
+    v["w_seeds_rest_f1_max"] = f3(ws.loc[~every, "f1_test"].max())
+    wg = _c("water/f1_gain_over_rule.csv").set_index("method").loc["isolation forest"]
+    v["w_gain_lo"] = f3(wg["ci_low"])
+    v["w_gain_hi"] = f3(wg["ci_high"])
     wr = wt[wt["method"].str.startswith("rule")].iloc[0]
     v["w_rule_f1"] = f3(wr["f1"])
     v["w_rule_events"] = f"{int(wr['events_detected'])} of {int(wr['events'])}"

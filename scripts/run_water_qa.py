@@ -1,5 +1,5 @@
 """Water-quality QA flags and event detectors on GECCO 2018; tuned on the development period
-(before 21 Sep 2016) and scored once on the held-out remainder. Writes results/water/*.
+(before 21 Sep 2016) and scored on the held-out remainder. Writes results/water/*.
 """
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
-from envqa import audit, config, detectors, util, water  # noqa: E402
+from envqa import audit, config, detectors, evaluate, util, water  # noqa: E402
 
 OUT = config.RESULTS / "water"
 PERSIST = [0, 15, 30, 60]
@@ -66,17 +66,35 @@ def main():
     # ---- isolation forest, fitted on development rows outside labelled events
     X = water.iforest_features(d, res)
     fit_rows = dev & ~d["EVENT"].to_numpy()
-    model = detectors.fit_iforest(X, fit_rows, seed=0)
-    s_if = detectors.iforest_score(model, X)
-    grid_if = []
-    for q in Q:
-        thr = float(np.nanquantile(s_if[dev].to_numpy(), q))
-        base = s_if > thr
-        for L in PERSIST:
-            s, _ = water.score_detector(detectors.persist(base, L), d, dev)
-            grid_if.append({"quantile": q, "threshold": thr, "persist": L, **s})
-    best_if = pick(grid_if)
-    pred_if = detectors.persist(s_if > best_if["threshold"], best_if["persist"])
+
+    def forest(seed):
+        """Fit with one random seed and choose quantile and persistence on the development period."""
+        s_if = detectors.iforest_score(detectors.fit_iforest(X, fit_rows, seed=seed), X)
+        grid = []
+        for q in Q:
+            thr = float(np.nanquantile(s_if[dev].to_numpy(), q))
+            base = s_if > thr
+            for L in PERSIST:
+                s, _ = water.score_detector(detectors.persist(base, L), d, dev)
+                grid.append({"quantile": q, "threshold": thr, "persist": L, **s})
+        best = pick(grid)
+        return detectors.persist(s_if > best["threshold"], best["persist"]), best, grid
+
+    pred_if, best_if, grid_if = forest(0)
+    # the forest is random: repeat fit, tuning and scoring for ten seeds (seed 0 is reported)
+    seeds = []
+    for seed in range(10):
+        pred, best, _ = forest(seed)
+        s, _ = water.score_detector(pred, d, test)
+        seeds.append({"seed": seed, "quantile": best["quantile"], "persist": best["persist"], "f1_dev": best["f1"],
+                      "f1_test": s["f1"], "events_detected": s["events_detected"], "events": s["events"],
+                      "false_episodes_per_day": s["false_episodes_per_day"]})
+    util.write_csv(pd.DataFrame(seeds), OUT / "iforest_seeds.csv")
+    # is a gain over the rule baseline larger than chance? (paired bootstrap over held-out days)
+    day = d.loc[test, "Time"].dt.strftime("%Y-%m-%d").to_numpy()
+    gains = [{"method": name, **evaluate.f1_gain_interval(p[test], pred_rule[test], d.loc[test, "EVENT"], day)}
+             for name, p in (("robust z", pred_rob), ("isolation forest", pred_if))]
+    util.write_csv(pd.DataFrame(gains), OUT / "f1_gain_over_rule.csv")
 
     util.write_csv(pd.DataFrame(grid_rule), OUT / "tuning_rule_dev.csv")
     util.write_csv(pd.DataFrame(grid_rob), OUT / "tuning_robust_dev.csv")
