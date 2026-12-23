@@ -22,7 +22,7 @@ HIST_END = "2026-09-30"    # last day of that archive when it was downloaded
 API_START = "2016-02-01"   # the v1 real-time API returns nothing earlier
 API_END = "2026-09-30"
 
-# Detector development / evaluation split (calendar years).
+# The development / held-out splits are airqa.SPLIT and water.SPLIT.
 
 # Weather (1-minute station data) is pulled for these windows only (volume).
 MET_WINDOWS = (

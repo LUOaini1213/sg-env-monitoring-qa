@@ -2,7 +2,7 @@
 
 Quality assurance of Singapore's public air-quality and weather data, a structured emissions inventory, Gaussian plume screening for a hypothetical stack, and event detection on a public drinking-water data set.
 
-> **Read this first.** This is a personal portfolio project on public data, built with AI assistance: an AI assistant drafted much of the code and text, and the author checked it through the tests, the verification against published examples and the mutation testing described below. It uses data that NEA and other agencies publish, but it is not affiliated with or endorsed by NEA, PUB or any other agency, and it is not an official analysis. The haze-episode labels were made by the author from public records. The dispersion part is a screening calculation for a hypothetical source that does not exist; it is not AERMOD and not a compliance assessment. Every number in this README is written by `scripts/render_readme.py` from the files in [`results/`](results/); a test fails if any number here cannot be found there.
+> **Read this first.** This is a personal portfolio project on public data, built with AI assistance: an AI assistant drafted much of the code and text. The checks behind it are the tests, the verification against published examples and the mutation testing described below. It uses data that NEA and other agencies publish, but it is not affiliated with or endorsed by NEA, PUB or any other agency, and it is not an official analysis. The haze-episode labels were made by the author from public records. The dispersion part is a screening calculation for a hypothetical source that does not exist; it is not AERMOD and not a compliance assessment. Every number in this README is written by `scripts/render_readme.py` from the files in [`results/`](results/); a test fails if any number here cannot be found there.
 
 <!-- README.md is generated from docs/README.template.md. Do not edit README.md by hand. -->
 
@@ -58,7 +58,7 @@ Thresholds were set before looking at any results: rate of change above 60 ug/m3
 
 ### Detectors against the revisions
 
-Everything from 2019-01-01 on is held out and was scored once; the years before it are for fitting and tuning. The robust detector flags |z| > 4.0 on the difference from the median of the other regions (median/MAD z-score on a trailing 30-day window) plus a CUSUM for persistent offsets; the isolation forest flags scores above the 99.7th percentile of its training scores; the gradient-boosting model is trained on the revision labels of the first two years and its threshold chosen on the third.
+Everything from 2019-01-01 on is held out: no setting was chosen on it (what was added after its scores were seen is listed under [Limitations](#limitations)); the years before it are for fitting and tuning. The robust detector flags |z| > 4.0 on the difference from the median of the other regions (median/MAD z-score on a trailing 30-day window) plus a CUSUM for persistent offsets; the isolation forest flags scores above the 99.7th percentile of its training scores; the gradient-boosting model is trained on the revision labels of the first two years and its threshold chosen on the third.
 
 | Method | Precision | Recall | F1 | Revision runs caught | Flags per thousand readings |
 |---|---|---|---|---|---|
@@ -160,7 +160,7 @@ One-minute measurements from a German drinking-water supplier (139,566 rows, 201
 
 QA findings: the clock is local time and jumps back an hour at 2016-10-30 02:00 (end of daylight saving), producing 120 rows with repeated local times; the pipeline rebuilds a strictly increasing clock and logs it. 1,044 rows have no measurements. Conductivity is reported in whole uS/cm and can sit on one value for hours, so the flat-line rule flags 17,814 conductivity minutes; these are review items, not proven faults.
 
-Detectors were tuned on the development period (29 events, before 2016-09-21) and scored once on the rest (22 events, 730 event minutes):
+Detectors were tuned on the development period (29 events, before 2016-09-21) and scored on the rest (22 events, 730 event minutes):
 
 | Method | Precision | Recall | F1 (official metric) | Events caught | Median delay (min) | False alarm episodes per day |
 |---|---|---|---|---|---|---|
@@ -283,7 +283,7 @@ Every input carries a label (22 inputs: 12 REAL, 4 DERIVED, 3 ASSUMPTION, 1 ILLU
 
 - **Labels.** The haze dates are the author's reading of advisories and news (some secondary reposts); revision labels treat every later change as an error, which over-counts faults; GECCO's events are mostly simulated by its organisers.
 - **Few episodes.** 7 haze episodes, 3 of them held out, cannot give tight recall estimates; alarms outside the labelled windows include real but undocumented hazy days.
-- **Development choices.** Settings were chosen on training data only, but the work was not strictly single-shot: the episode CUSUM was redesigned once after its first run missed most training episodes, and the supervised model and the rule-plus-robust union were added after the first held-out scores of the other air detectors had been seen.
+- **Development choices.** Settings were chosen on training data only, but the work was not strictly single-shot: the episode CUSUM was redesigned once after its first run missed most training episodes, and the supervised model and the rule-plus-robust union were added after the first held-out scores of the other air detectors had been seen. The ten-seed repeats and the intervals for the F1 gain were also added later, as a check on the ranking; no setting was changed because of them.
 - **Synthetic faults are idealised.** Their shapes and sizes are the author's choices; real faults are messier.
 - **Regional data only.** The archive gives one value per region, not per station, so station faults are only visible through regional aggregates.
 - **Dispersion is screening.** Flat terrain, no building downwash, no chemistry (all NOx treated as NO2), mixing height from SCREEN3's wind-speed rule, cloud cover from Changi Airport about 37 km away, and a hypothetical source. It is not AERMOD and not a compliance result.

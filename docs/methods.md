@@ -99,7 +99,7 @@ quality variable); robust z (largest absolute deviation of a quality variable fr
 the variable's resolution); isolation forest on deviations, changes and 10-minute spread, fitted
 on development rows outside events. Each detector may keep a flag on for 0-60 minutes. All settings
 are chosen by the official point-wise F1 on the development period (before 21 Sep 2016); the
-remainder is scored once.
+remainder is used for scoring only.
 
 ## 7. Report, tests and mutation testing
 

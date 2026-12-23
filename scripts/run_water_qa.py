@@ -1,5 +1,5 @@
 """Water-quality QA flags and event detectors on GECCO 2018; tuned on the development period
-(before 21 Sep 2016) and scored once on the held-out remainder. Writes results/water/*.
+(before 21 Sep 2016) and scored on the held-out remainder. Writes results/water/*.
 """
 from __future__ import annotations
 
